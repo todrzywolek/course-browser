@@ -26822,7 +26822,7 @@
           {
             "id": "273a1c8e-136b-4dc9-b25c-41bc3f522a5e",
             "name": "L01: Zanim zaczniemy",
-            "description": "<div class=\"bn-block-group\" data-node-type=\"blockGroup\"><div class=\"bn-block-outer\" data-id=\"e31bfb8a3bfcea0a-0\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"e31bfb8a3bfcea0a-0\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"paragraph\"><p class=\"bn-inline-content\">Dowiesz się, czym jest retrofit i na czym polega nasz masterclass. Poznasz też plan na najbliższe 5 tygodni i dowiesz się, co przygotować, żeby bez problemu wystartować!</p></div></div></div><div class=\"bn-block-outer\" data-id=\"e31bfb8a3bfcea0a-1\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"e31bfb8a3bfcea0a-1\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"heading\" data-level=\"4\"><h4 class=\"bn-inline-content\">Materiały do lekcji:</h4></div></div></div><div class=\"bn-block-outer\" data-id=\"e31bfb8a3bfcea0a-2\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"e31bfb8a3bfcea0a-2\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\">Repozytorium (aplikacja Retrofit, gałęzie week-1 do week-5): <a href=\"https://ainaprodzie.pl/repo\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">ainaprodzie.pl/repo</a></p></div></div></div><div class=\"bn-block-outer\" data-id=\"e31bfb8a3bfcea0a-3\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"e31bfb8a3bfcea0a-3\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\">Discord kursu (pytania między Q&amp;A, dyskusje, pomoc przy zadaniach): <a href=\"https://ainaprodzie.pl/community\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">ainaprodzie.pl/community</a></p></div></div></div><div class=\"bn-block-outer\" data-id=\"e31bfb8a3bfcea0a-4\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"e31bfb8a3bfcea0a-4\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\">Narzędzia przed startem: JDK 25, Docker z Compose, Node 24, git</p></div></div></div><div class=\"bn-block-outer\" data-id=\"e31bfb8a3bfcea0a-5\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"e31bfb8a3bfcea0a-5\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\">Uruchomienie aplikacji na gałęzi master: ./mvnw spring-boot:run</p></div></div></div><div class=\"bn-block-outer\" data-id=\"e31bfb8a3bfcea0a-6\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"e31bfb8a3bfcea0a-6\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\">Klucz API Gemini (darmowy limit): <a href=\"https://aistudio.google.com\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">aistudio.google.com</a></p></div></div></div><div class=\"bn-block-outer\" data-id=\"e31bfb8a3bfcea0a-7\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"e31bfb8a3bfcea0a-7\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\">Klucz API Anthropic: <a href=\"https://platform.claude.com\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">platform.claude.com</a></p></div></div></div><div class=\"bn-block-outer\" data-id=\"e31bfb8a3bfcea0a-8\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"e31bfb8a3bfcea0a-8\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\">Opcjonalnie: Ollama do modeli lokalnych</p></div></div></div></div>",
+            "description": "<div class=\"bn-block-group\" data-node-type=\"blockGroup\"><div class=\"bn-block-outer\" data-id=\"57901a64aa674cd2-0\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"57901a64aa674cd2-0\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"paragraph\"><p class=\"bn-inline-content\">Dowiesz się, czym jest retrofit i na czym polega nasz masterclass. Poznasz też plan na najbliższe 5 tygodni i dowiesz się, co przygotować, żeby bez problemu wystartować!</p></div></div></div><div class=\"bn-block-outer\" data-id=\"57901a64aa674cd2-1\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"57901a64aa674cd2-1\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"paragraph\"><p class=\"bn-inline-content\"> </p></div></div></div><div class=\"bn-block-outer\" data-id=\"57901a64aa674cd2-2\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"57901a64aa674cd2-2\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"heading\" data-level=\"4\"><h4 class=\"bn-inline-content\">Materiały do lekcji:</h4></div></div></div><div class=\"bn-block-outer\" data-id=\"57901a64aa674cd2-3\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"57901a64aa674cd2-3\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\"><a href=\"https://ainaprodzie.pl/repo\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Repozytorium</a> (aplikacja Retrofit, gałęzie week-1 do week-5)</p></div></div></div><div class=\"bn-block-outer\" data-id=\"57901a64aa674cd2-4\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"57901a64aa674cd2-4\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\"><a href=\"https://ainaprodzie.pl/community\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Discord kursu</a> (pytania między Q&amp;A, dyskusje, pomoc przy zadaniach)</p></div></div></div><div class=\"bn-block-outer\" data-id=\"57901a64aa674cd2-5\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"57901a64aa674cd2-5\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\">Narzędzia przed startem: JDK 25, Docker z Compose, Node 24, git</p></div></div></div><div class=\"bn-block-outer\" data-id=\"57901a64aa674cd2-6\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"57901a64aa674cd2-6\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\">Uruchomienie aplikacji na gałęzi master: <code>./mvnw spring-boot:run</code></p></div></div></div><div class=\"bn-block-outer\" data-id=\"57901a64aa674cd2-7\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"57901a64aa674cd2-7\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\"><a href=\"https://aistudio.google.com\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Klucz API Gemini</a> (darmowy limit)</p></div></div></div><div class=\"bn-block-outer\" data-id=\"57901a64aa674cd2-8\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"57901a64aa674cd2-8\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\"><a href=\"https://platform.claude.com\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Klucz API Anthropic</a></p></div></div></div><div class=\"bn-block-outer\" data-id=\"57901a64aa674cd2-9\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"57901a64aa674cd2-9\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\">Opcjonalnie: Ollama do modeli lokalnych</p></div></div></div></div>",
             "video_drive_id": "1WPQkoMLasDVY2SMYx2jJFsqIV187Xvnk",
             "documents": [
               {
@@ -26866,6 +26866,48 @@
                 "drive_id": "1-xhChdtdCNdxee7tE1HYjK3P_fu6MVOZ",
                 "mime": "application/zip",
                 "_source_id": "508e69ce-1e57-4415-b06e-ed91b8349b1f"
+              },
+              {
+                "name": "ANP_M00L01.mp3",
+                "drive_id": "1jTYOvzx4ITBHJHcZ5q9W4_VPip90g_23",
+                "mime": "audio/mpeg",
+                "_source_id": "1c209bb3-8133-4b48-865c-7f8bded75f96"
+              },
+              {
+                "name": "ANP_M00L01_prezentacja.pdf",
+                "drive_id": "1KI73Q81r2xTXHXutA9rFQ3j5sJzNJeTs",
+                "mime": "application/pdf",
+                "_source_id": "492c4871-e6c4-4db0-83f8-9c543030f1ce"
+              },
+              {
+                "name": "ANP_M00L01_transkrypcja.pdf",
+                "drive_id": "1e_HXKIAg0MfcMWnF2JqH8JimF8jUaP7v",
+                "mime": "application/pdf",
+                "_source_id": "7e07a0dd-5ec4-4b30-8552-7bb8603052ed"
+              },
+              {
+                "name": "ANP_M00_wszystkie_mp3.zip",
+                "drive_id": "1KqIdLhHmpqgwq47YoRDqWR56DigQJGeV",
+                "mime": "application/zip",
+                "_source_id": "9d513674-506e-40eb-997d-5bdc54d8a026"
+              },
+              {
+                "name": "ANP_M00_wszystkie_prezentacje.zip",
+                "drive_id": "1naEMkY2KJfgyElPe5RDCHPVgzVlLcjJn",
+                "mime": "application/zip",
+                "_source_id": "ddffffca-5f87-4003-b5d5-87dc2f9502ac"
+              },
+              {
+                "name": "ANP_M00_wszystkie_transkrypcje.zip",
+                "drive_id": "1T3xVcB5aPzkFv5Hl4Om9U_4ZGLIxFl1p",
+                "mime": "application/zip",
+                "_source_id": "05910806-2595-42ad-ac73-a97687116a4a"
+              },
+              {
+                "name": "ANP_M00_transkrypcje.md",
+                "drive_id": "1rkdCawfe9ABB8dob_RIgXfHOO4XtL1oC",
+                "mime": "text/markdown",
+                "_source_id": "71c34c95-ec6d-48bb-af67-f1840ae33744"
               }
             ],
             "_publisher_id": "273a1c8e-136b-4dc9-b25c-41bc3f522a5e"
@@ -26873,7 +26915,7 @@
           {
             "id": "2fc523dc-4fc8-47b1-96e0-2e87b4c07a55",
             "name": "L02: Jak działa LLM",
-            "description": "<div class=\"bn-block-group\" data-node-type=\"blockGroup\"><div class=\"bn-block-outer\" data-id=\"40426c648a1f7fb9-0\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"40426c648a1f7fb9-0\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"paragraph\"><p class=\"bn-inline-content\">Opcjonalna lekcja, jeśli chcesz odświeżyć lub uporządkować podstawy. Dowiesz się, jak LLM-y generują odpowiedzi i co warto wiedzieć, gdy korzystasz z nich w swojej aplikacji. Będzie też o tokenach, oknie kontekstowym, halucynacjach, wywoływaniu narzędzi, harnessie, Structured Outputs i effort (z naciskiem na koszty i bezpieczeństwo).</p></div></div></div><div class=\"bn-block-outer\" data-id=\"40426c648a1f7fb9-1\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"40426c648a1f7fb9-1\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"heading\" data-level=\"4\"><h4 class=\"bn-inline-content\">Materiały do lekcji:</h4></div></div></div><div class=\"bn-block-outer\" data-id=\"40426c648a1f7fb9-2\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"40426c648a1f7fb9-2\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\">Repozytorium: <a href=\"https://ainaprodzie.pl/repo\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">ainaprodzie.pl/repo</a></p></div></div></div><div class=\"bn-block-outer\" data-id=\"40426c648a1f7fb9-3\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"40426c648a1f7fb9-3\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\">Tokenizer OpenAI (podział tekstu na tokeny, przykład z lekcji): <a href=\"https://platform.openai.com/tokenizer\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">platform.openai.com/tokenizer</a></p></div></div></div></div>",
+            "description": "<div class=\"bn-block-group\" data-node-type=\"blockGroup\"><div class=\"bn-block-outer\" data-id=\"eba6154bd652807a-0\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"eba6154bd652807a-0\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"paragraph\"><p class=\"bn-inline-content\">Opcjonalna lekcja, jeśli chcesz odświeżyć lub uporządkować podstawy. Dowiesz się, jak LLM-y generują odpowiedzi i co warto wiedzieć, gdy korzystasz z nich w swojej aplikacji. Będzie też o tokenach, oknie kontekstowym, halucynacjach, wywoływaniu narzędzi, harnessie, Structured Outputs i effort (z naciskiem na koszty i bezpieczeństwo).</p></div></div></div><div class=\"bn-block-outer\" data-id=\"eba6154bd652807a-1\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"eba6154bd652807a-1\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"paragraph\"><p class=\"bn-inline-content\"> </p></div></div></div><div class=\"bn-block-outer\" data-id=\"eba6154bd652807a-2\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"eba6154bd652807a-2\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"heading\" data-level=\"4\"><h4 class=\"bn-inline-content\">Materiały do lekcji:</h4></div></div></div><div class=\"bn-block-outer\" data-id=\"eba6154bd652807a-3\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"eba6154bd652807a-3\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\"><a href=\"https://ainaprodzie.pl/repo\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Repozytorium</a></p></div></div></div><div class=\"bn-block-outer\" data-id=\"eba6154bd652807a-4\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"eba6154bd652807a-4\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\"><a href=\"https://platform.openai.com/tokenizer\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Tokenizer OpenAI</a> (podział tekstu na tokeny, przykład z lekcji)</p></div></div></div></div>",
             "video_drive_id": "1ejLFGFqMl7NBroFjf3rbsPG7R320VRLr",
             "documents": [
               {
@@ -26893,6 +26935,24 @@
                 "drive_id": "1D0Kwh8xPuK77vu-0iGl49LuV1M1NJxMv",
                 "mime": "application/pdf",
                 "_source_id": "c0636312-ac41-47f2-8332-694beb1eef6a"
+              },
+              {
+                "name": "ANP_M00L02.mp3",
+                "drive_id": "1__eRwh8AzGjOXALyLjy6aqBa0tizNbKy",
+                "mime": "audio/mpeg",
+                "_source_id": "29ae995d-eb18-4988-ab98-95653f451390"
+              },
+              {
+                "name": "ANP_M00L02_prezentacja.pdf",
+                "drive_id": "1O6wh3qeZXYXTlAmY0MLehHjjZ5cpAYYD",
+                "mime": "application/pdf",
+                "_source_id": "2b29bdfb-4f42-40c2-80f5-324124b29593"
+              },
+              {
+                "name": "ANP_M00L02_transkrypcja.pdf",
+                "drive_id": "1p_tDMQZmYXTgwW7vYY7JyXfbq470a31U",
+                "mime": "application/pdf",
+                "_source_id": "a6c8d570-9b3a-468f-aca3-a42dcb04c518"
               }
             ],
             "_publisher_id": "2fc523dc-4fc8-47b1-96e0-2e87b4c07a55"
@@ -26906,7 +26966,7 @@
           {
             "id": "b366726f-d740-41d8-bc6d-a5fc2daa13ec",
             "name": "L01: Retrofit od środka",
-            "description": "<div class=\"bn-block-group\" data-node-type=\"blockGroup\"><div class=\"bn-block-outer\" data-id=\"207079142d3bc084-0\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"207079142d3bc084-0\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"paragraph\"><p class=\"bn-inline-content\">Poznaj Retrofit - aplikację, którą przez najbliższe tygodnie będziemy rozbudowywać o AI. Zobaczysz, jak działa od środka i dlaczego kilka decyzji architektonicznych pozwoli nam dodawać nowe funkcje bez obchodzenia istniejących uprawnień i reguł biznesowych.</p></div></div></div><div class=\"bn-block-outer\" data-id=\"2cd7a2d3-4a55-4f22-9dcd-8f433b547a69\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"2cd7a2d3-4a55-4f22-9dcd-8f433b547a69\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"paragraph\"><p class=\"bn-inline-content\"><span class=\"ProseMirror-trailingBreak\" style=\"display: inline-block;\"></span></p></div></div></div><div class=\"bn-block-outer\" data-id=\"1ed36196-f921-489a-baf7-f80746d84112\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"1ed36196-f921-489a-baf7-f80746d84112\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"paragraph\"><p class=\"bn-inline-content\"><strong>Do zrobienia:</strong> Uruchom Retrofit lokalnie i sprawdź, jak wygląda to samo zgłoszenie z perspektywy klienta, supportu oraz użytkownika z innej organizacji.</p></div></div></div><div class=\"bn-block-outer\" data-id=\"29dfc7d7-8d59-4f75-a109-b95c1958b9b9\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"29dfc7d7-8d59-4f75-a109-b95c1958b9b9\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"paragraph\"><p class=\"bn-inline-content\"><span class=\"ProseMirror-trailingBreak\" style=\"display: inline-block;\"></span></p></div></div></div><div class=\"bn-block-outer\" data-id=\"207079142d3bc084-1\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"207079142d3bc084-1\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"heading\" data-level=\"4\"><h4 class=\"bn-inline-content\">Materiały do lekcji:</h4></div></div></div><div class=\"bn-block-outer\" data-id=\"207079142d3bc084-2\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"207079142d3bc084-2\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\">Repozytorium (kod aplikacji Retrofit, decyzje w docs/adr): <a href=\"https://ainaprodzie.pl/repo\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">ainaprodzie.pl/repo</a></p></div></div></div><div class=\"bn-block-outer\" data-id=\"207079142d3bc084-3\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"207079142d3bc084-3\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\">Uruchomienie aplikacji (localhost:8080, kontener PostgreSQL startuje automatycznie): ./mvnw spring-boot:run</p></div></div></div><div class=\"bn-block-outer\" data-id=\"207079142d3bc084-4\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"207079142d3bc084-4\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\">Konta testowe (hasło każdego konta: password): <a href=\"mailto:user@example.com\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">user@example.com</a>, <a href=\"mailto:support@example.com\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">support@example.com</a>, <a href=\"mailto:greta.lind@globex.example\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">greta.lind@globex.example</a>, <a href=\"mailto:irene.walsh@initech.example\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">irene.walsh@initech.example</a></p></div></div></div><div class=\"bn-block-outer\" data-id=\"207079142d3bc084-5\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"207079142d3bc084-5\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\">Czyszczenie kontenerów w razie problemów: docker compose down -v --remove-orphans</p></div></div></div><div class=\"bn-block-outer\" data-id=\"207079142d3bc084-6\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"207079142d3bc084-6\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\">Repo Retrofit jako wzorzec dla agenta (Claude Code, Cursor, Codex) w waszym repo: /add-dir ../retrofit</p></div></div></div><div class=\"bn-block-outer\" data-id=\"207079142d3bc084-7\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"207079142d3bc084-7\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\">LiteLLM (bramka LLM, przez którą evale wołają prawdziwy model)</p></div></div></div></div>",
+            "description": "<div class=\"bn-block-group\" data-node-type=\"blockGroup\"><div class=\"bn-block-outer\" data-id=\"f4dd71b259cd99c4-0\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"f4dd71b259cd99c4-0\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"paragraph\"><p class=\"bn-inline-content\">Poznaj Retrofit - aplikację, którą przez najbliższe tygodnie będziemy rozbudowywać o AI. Zobaczysz, jak działa od środka i dlaczego kilka decyzji architektonicznych pozwoli nam dodawać nowe funkcje bez obchodzenia istniejących uprawnień i reguł biznesowych.</p></div></div></div><div class=\"bn-block-outer\" data-id=\"f4dd71b259cd99c4-1\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"f4dd71b259cd99c4-1\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"paragraph\"><p class=\"bn-inline-content\"> </p></div></div></div><div class=\"bn-block-outer\" data-id=\"f4dd71b259cd99c4-2\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"f4dd71b259cd99c4-2\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"paragraph\"><p class=\"bn-inline-content\"><strong>Do zrobienia:</strong> Uruchom Retrofit lokalnie i sprawdź, jak wygląda to samo zgłoszenie z perspektywy klienta, supportu oraz użytkownika z innej organizacji.</p></div></div></div><div class=\"bn-block-outer\" data-id=\"f4dd71b259cd99c4-3\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"f4dd71b259cd99c4-3\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"paragraph\"><p class=\"bn-inline-content\"> </p></div></div></div><div class=\"bn-block-outer\" data-id=\"f4dd71b259cd99c4-4\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"f4dd71b259cd99c4-4\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"heading\" data-level=\"4\"><h4 class=\"bn-inline-content\">Materiały do lekcji:</h4></div></div></div><div class=\"bn-block-outer\" data-id=\"f4dd71b259cd99c4-5\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"f4dd71b259cd99c4-5\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\"><a href=\"https://ainaprodzie.pl/repo\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Repozytorium</a> (kod aplikacji Retrofit, decyzje w <code>docs/adr</code>)</p></div></div></div><div class=\"bn-block-outer\" data-id=\"f4dd71b259cd99c4-6\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"f4dd71b259cd99c4-6\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\"><a href=\"http://localhost:8080\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Aplikacja Retrofit lokalnie</a></p></div></div></div><div class=\"bn-block-outer\" data-id=\"f4dd71b259cd99c4-7\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"f4dd71b259cd99c4-7\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\">Uruchomienie aplikacji (kontener PostgreSQL startuje automatycznie): <code>./mvnw spring-boot:run</code></p></div></div></div><div class=\"bn-block-outer\" data-id=\"f4dd71b259cd99c4-8\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"f4dd71b259cd99c4-8\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\">Konta testowe (hasło każdego konta: password): <a href=\"mailto:user@example.com\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">user@example.com</a>, <a href=\"mailto:support@example.com\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">support@example.com</a>, <a href=\"mailto:greta.lind@globex.example\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">greta.lind@globex.example</a>, <a href=\"mailto:irene.walsh@initech.example\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">irene.walsh@initech.example</a></p></div></div></div><div class=\"bn-block-outer\" data-id=\"f4dd71b259cd99c4-9\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"f4dd71b259cd99c4-9\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\">Czyszczenie kontenerów w razie problemów: <code>docker compose down -v --remove-orphans</code></p></div></div></div><div class=\"bn-block-outer\" data-id=\"f4dd71b259cd99c4-10\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"f4dd71b259cd99c4-10\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\">Repo Retrofit jako wzorzec dla agenta (Claude Code, Cursor, Codex) w Waszym repo: <code>/add-dir ../retrofit</code></p></div></div></div><div class=\"bn-block-outer\" data-id=\"f4dd71b259cd99c4-11\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"f4dd71b259cd99c4-11\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\"><a href=\"https://docs.litellm.ai/\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">LiteLLM</a> (bramka LLM, przez którą evale wołają prawdziwy model)</p></div></div></div></div>",
             "video_drive_id": "1YoL0On6uj3ozjZVi6LaiqjluakYyW2Tc",
             "documents": [
               {
@@ -26950,13 +27010,56 @@
                 "drive_id": "1d7FlrvMxjqunHKixhs7WKJ6yqs2AE_mC",
                 "mime": "application/zip",
                 "_source_id": "8b1fd273-5444-4f58-a267-3416899a1e20"
+              },
+              {
+                "name": "ANP_M01L01.mp3",
+                "drive_id": "1YpmQRkHnqS5X1OMZ9NcoXj6s59LVfvwV",
+                "mime": "audio/mpeg",
+                "_source_id": "1427ab92-3aa5-44b1-bc7e-e4bf5b943118"
+              },
+              {
+                "name": "ANP_M01L01_prezentacja.pdf",
+                "drive_id": "19vxgZJov5dK1xeDTPQv3mkhWrf4PvfXG",
+                "mime": "application/pdf",
+                "_source_id": "f8f6f44c-eb69-41b1-a73f-85f5a8777b0f"
+              },
+              {
+                "name": "ANP_M01L01_transkrypcja.pdf",
+                "drive_id": "1y1ppLetfk4o7Yuf7YzkHOI-cCVfo2U5V",
+                "mime": "application/pdf",
+                "_source_id": "c5d1ed22-902e-432b-8b50-f1b9c9ab86cb"
+              },
+              {
+                "name": "ANP_M01_wszystkie_mp3.zip",
+                "drive_id": "14cGhzq4zCp47wKJZLvrK9P-0exiNMvPC",
+                "mime": "application/zip",
+                "_source_id": "0a3ed332-693c-47c5-a4c8-1447508aabce"
+              },
+              {
+                "name": "ANP_M01_wszystkie_prezentacje.zip",
+                "drive_id": "1IOoO8VUzIx43l7UnX8302Q_aTyol1Fz2",
+                "mime": "application/zip",
+                "_source_id": "deedd607-784a-4bd4-b329-eb86b93d625a"
+              },
+              {
+                "name": "ANP_M01_wszystkie_transkrypcje.zip",
+                "drive_id": "1nHC0PCPlnYWITcwMBCqG-h1f-apo5sJK",
+                "mime": "application/zip",
+                "_source_id": "e2e10f6e-4916-463c-a06a-85ca0d68cb99"
+              },
+              {
+                "name": "ANP_M01_transkrypcje.md",
+                "drive_id": "1LH8eyf_ra2ZhRI4nBhAlIdOArR--aFjt",
+                "mime": "text/markdown",
+                "_source_id": "b8ab929d-9feb-46ae-98fa-1a1e3ab327cf"
               }
-            ]
+            ],
+            "_publisher_id": "b366726f-d740-41d8-bc6d-a5fc2daa13ec"
           },
           {
             "id": "6e0ad4d9-a7c2-4e43-b99d-51e725cc8117",
             "name": "L02: Dobór modelu",
-            "description": "<div class=\"bn-block-group\" data-node-type=\"blockGroup\"><div class=\"bn-block-outer\" data-id=\"457937962ef7c4f7-0\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"457937962ef7c4f7-0\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"paragraph\"><p class=\"bn-inline-content\">Jak wybrać model, żeby nie stracić tygodni na testowanie rozwiązań, których i tak nie będzie można wdrożyć? Poznasz podejście, w którym najpierw weryfikujesz ograniczenia prawne, wymagania dotyczące danych i możliwości dostawców, a dopiero później sprawdzasz jakość modeli na konkretnych zadaniach.</p></div></div></div><div class=\"bn-block-outer\" data-id=\"0a42e155-a090-4d91-9a25-47c03f2cc169\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"0a42e155-a090-4d91-9a25-47c03f2cc169\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"paragraph\"><p class=\"bn-inline-content\"><span class=\"ProseMirror-trailingBreak\" style=\"display: inline-block;\"></span></p></div></div></div><div class=\"bn-block-outer\" data-id=\"457937962ef7c4f7-1\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"457937962ef7c4f7-1\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"heading\" data-level=\"4\"><h4 class=\"bn-inline-content\">Materiały do lekcji:</h4></div></div></div><div class=\"bn-block-outer\" data-id=\"457937962ef7c4f7-2\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"457937962ef7c4f7-2\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\"><a href=\"https://claude.com/regional-compliance\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Anthropic - regiony przetwarzania danych</a></p></div></div></div><div class=\"bn-block-outer\" data-id=\"457937962ef7c4f7-3\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"457937962ef7c4f7-3\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\"><a href=\"https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/data-residency\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Google - data residency w Gemini Enterprise Agent Platform</a></p></div></div></div><div class=\"bn-block-outer\" data-id=\"457937962ef7c4f7-4\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"457937962ef7c4f7-4\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\"><a href=\"https://developers.openai.com/api/docs/guides/data-residency\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">OpenAI - data residency w API</a></p></div></div></div><div class=\"bn-block-outer\" data-id=\"457937962ef7c4f7-7\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"457937962ef7c4f7-7\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\"><a href=\"https://arena.ai/leaderboard\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">LMArena - ranking modeli na podstawie ocen użytkowników</a></p></div></div></div><div class=\"bn-block-outer\" data-id=\"457937962ef7c4f7-10\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"457937962ef7c4f7-10\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\"><a href=\"https://artificialanalysis.ai/\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Artificial Analysis - porównanie wydajności, szybkości i kosztów modeli</a></p></div></div></div></div>",
+            "description": "<div class=\"bn-block-group\" data-node-type=\"blockGroup\"><div class=\"bn-block-outer\" data-id=\"898cf43c383ea16a-0\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"898cf43c383ea16a-0\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"paragraph\"><p class=\"bn-inline-content\">Jak wybrać model, żeby nie stracić tygodni na testowanie rozwiązań, których i tak nie będzie można wdrożyć? Poznasz podejście, w którym najpierw weryfikujesz ograniczenia prawne, wymagania dotyczące danych i możliwości dostawców, a dopiero później sprawdzasz jakość modeli na konkretnych zadaniach.</p></div></div></div><div class=\"bn-block-outer\" data-id=\"898cf43c383ea16a-1\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"898cf43c383ea16a-1\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"paragraph\"><p class=\"bn-inline-content\"> </p></div></div></div><div class=\"bn-block-outer\" data-id=\"898cf43c383ea16a-2\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"898cf43c383ea16a-2\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"heading\" data-level=\"4\"><h4 class=\"bn-inline-content\">Materiały do lekcji:</h4></div></div></div><div class=\"bn-block-outer\" data-id=\"898cf43c383ea16a-3\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"898cf43c383ea16a-3\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\"><a href=\"https://claude.com/regional-compliance\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Anthropic - regiony przetwarzania danych</a></p></div></div></div><div class=\"bn-block-outer\" data-id=\"898cf43c383ea16a-4\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"898cf43c383ea16a-4\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\"><a href=\"https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/data-residency\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Google - data residency w Gemini Enterprise Agent Platform</a></p></div></div></div><div class=\"bn-block-outer\" data-id=\"898cf43c383ea16a-5\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"898cf43c383ea16a-5\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\"><a href=\"https://developers.openai.com/api/docs/guides/data-residency\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">OpenAI - data residency w API</a></p></div></div></div><div class=\"bn-block-outer\" data-id=\"898cf43c383ea16a-6\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"898cf43c383ea16a-6\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\"><a href=\"https://arena.ai/leaderboard\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">LMArena - ranking modeli na podstawie ocen użytkowników</a></p></div></div></div><div class=\"bn-block-outer\" data-id=\"898cf43c383ea16a-7\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"898cf43c383ea16a-7\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\"><a href=\"https://artificialanalysis.ai/\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Artificial Analysis - porównanie wydajności, szybkości i kosztów modeli</a></p></div></div></div></div>",
             "video_drive_id": "1aLXdMfJtQYZljssJ2tV9zw-n4NpEVZAt",
             "documents": [
               {
@@ -26976,13 +27079,32 @@
                 "drive_id": "1fveAiBeLeOzMHfSQycQSKJZQMebIykf5",
                 "mime": "application/pdf",
                 "_source_id": "f054c865-8c18-4986-b8ea-de4f1a1ddc7c"
+              },
+              {
+                "name": "ANP_M01L02.mp3",
+                "drive_id": "1be_t0qigjKjKgNp0OzkYhOHNqKEPYZmz",
+                "mime": "audio/mpeg",
+                "_source_id": "b271354c-be37-4212-a4c8-3d6ba7928976"
+              },
+              {
+                "name": "ANP_M01L02_prezentacja.pdf",
+                "drive_id": "16o_Net06L8u645WWU-nFZGVrp_7D47wU",
+                "mime": "application/pdf",
+                "_source_id": "99a57696-35e5-4127-84ab-17496ed8e506"
+              },
+              {
+                "name": "ANP_M01L02_transkrypcja.pdf",
+                "drive_id": "19JE54BaiPS0J5spIXqxNHw9Jt2GMuI45",
+                "mime": "application/pdf",
+                "_source_id": "3b87bac8-3ced-4e94-9808-4e2a8dd97590"
               }
-            ]
+            ],
+            "_publisher_id": "6e0ad4d9-a7c2-4e43-b99d-51e725cc8117"
           },
           {
             "id": "dedad572-7559-450e-9ad5-f064c5edce67",
             "name": "L03: Stos AI: LiteLLM",
-            "description": "<div class=\"bn-block-group\" data-node-type=\"blockGroup\"><div class=\"bn-block-outer\" data-id=\"35b3a791d6d49bb9-0\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"35b3a791d6d49bb9-0\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"paragraph\"><p class=\"bn-inline-content\">Co się stanie, gdy dostawca modelu przestanie odpowiadać albo trzeba będzie zmienić model na inny? Zobaczysz, jak LiteLLM pozwala zarządzać dostawcami i modelami bez konieczności wprowadzania zmian w kodzie aplikacji, a przy okazji kontrolować dostęp, limity i koszty.</p></div></div></div><div class=\"bn-block-outer\" data-id=\"4d4041e1-b16d-40af-90fe-814b15339c08\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"4d4041e1-b16d-40af-90fe-814b15339c08\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"paragraph\"><p class=\"bn-inline-content\"><span class=\"ProseMirror-trailingBreak\" style=\"display: inline-block;\"></span></p></div></div></div><div class=\"bn-block-outer\" data-id=\"35b3a791d6d49bb9-1\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"35b3a791d6d49bb9-1\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"heading\" data-level=\"4\"><h4 class=\"bn-inline-content\">Materiały do lekcji:</h4></div></div></div><div class=\"bn-block-outer\" data-id=\"35b3a791d6d49bb9-2\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"35b3a791d6d49bb9-2\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\">Repozytorium: <a href=\"https://ainaprodzie.pl/repo\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">ainaprodzie.pl/repo</a></p></div></div></div><div class=\"bn-block-outer\" data-id=\"35b3a791d6d49bb9-3\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"35b3a791d6d49bb9-3\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\">Dokumentacja <a href=\"https://docs.litellm.ai/docs/proxy/quick_start\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">LiteLLM Proxy</a></p></div></div></div><div class=\"bn-block-outer\" data-id=\"35b3a791d6d49bb9-4\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"35b3a791d6d49bb9-4\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\">Panel LiteLLM lokalnie (logi, modele, routing i statystyki wykorzystania): <a href=\"http://localhost:4000/ui\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">localhost:4000/ui</a></p></div></div></div></div>",
+            "description": "<div class=\"bn-block-group\" data-node-type=\"blockGroup\"><div class=\"bn-block-outer\" data-id=\"614fe63973472d28-0\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"614fe63973472d28-0\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"paragraph\"><p class=\"bn-inline-content\">Co się stanie, gdy dostawca modelu przestanie odpowiadać albo trzeba będzie zmienić model na inny? Zobaczysz, jak LiteLLM pozwala zarządzać dostawcami i modelami bez konieczności wprowadzania zmian w kodzie aplikacji, a przy okazji kontrolować dostęp, limity i koszty.</p></div></div></div><div class=\"bn-block-outer\" data-id=\"614fe63973472d28-1\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"614fe63973472d28-1\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"paragraph\"><p class=\"bn-inline-content\"> </p></div></div></div><div class=\"bn-block-outer\" data-id=\"614fe63973472d28-2\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"614fe63973472d28-2\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"paragraph\"><p class=\"bn-inline-content\"><strong>Do zrobienia:</strong> Poklikaj po panelu LiteLLM. Zobacz, jak są zdefiniowane modele i ich parametry, jak działa auto router, retry i grupy dostępowe z budżetami. W zakładkach Logs i Usage sprawdź, co faktycznie trafiło do modelu, czy zadziałał cache i ile kosztowało żądanie.</p></div></div></div><div class=\"bn-block-outer\" data-id=\"614fe63973472d28-3\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"614fe63973472d28-3\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"paragraph\"><p class=\"bn-inline-content\"> </p></div></div></div><div class=\"bn-block-outer\" data-id=\"614fe63973472d28-4\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"614fe63973472d28-4\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"heading\" data-level=\"4\"><h4 class=\"bn-inline-content\">Materiały do lekcji:</h4></div></div></div><div class=\"bn-block-outer\" data-id=\"614fe63973472d28-5\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"614fe63973472d28-5\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\"><a href=\"https://ainaprodzie.pl/repo\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Repozytorium</a></p></div></div></div><div class=\"bn-block-outer\" data-id=\"614fe63973472d28-6\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"614fe63973472d28-6\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\">Dokumentacja <a href=\"https://docs.litellm.ai/docs/proxy/quick_start\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">LiteLLM Proxy</a></p></div></div></div><div class=\"bn-block-outer\" data-id=\"614fe63973472d28-7\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"614fe63973472d28-7\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\"><a href=\"http://localhost:4000/ui\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Panel LiteLLM lokalnie</a> (logi, modele, routing i statystyki wykorzystania)</p></div></div></div></div>",
             "video_drive_id": "1X82EtR_GzUBU4fMuZupqW20sh-8U3Mtd",
             "documents": [
               {
@@ -27002,13 +27124,32 @@
                 "drive_id": "1qGWi271aSHbxQrLU7QW09sBAbaQVCorE",
                 "mime": "application/pdf",
                 "_source_id": "d51f75db-da03-455b-b623-52f5822b5126"
+              },
+              {
+                "name": "ANP_M01L03.mp3",
+                "drive_id": "1BhRkyRpIR3KipIXLVsN-C85mYcehtmNB",
+                "mime": "audio/mpeg",
+                "_source_id": "b35cab4d-162b-4aa2-8015-74e3094615d7"
+              },
+              {
+                "name": "ANP_M01L03_prezentacja.pdf",
+                "drive_id": "1xIZY-2DsZGkYvxeHP4xDcOnboNx4nYyb",
+                "mime": "application/pdf",
+                "_source_id": "7594abe6-993e-4644-85f8-c9820de52d8f"
+              },
+              {
+                "name": "ANP_M01L03_transkrypcja.pdf",
+                "drive_id": "1lUpl3_04wX_McCdj4rqDyCfA2HLs-ZAt",
+                "mime": "application/pdf",
+                "_source_id": "a67392b7-705e-4a92-9082-20d0908dc676"
               }
-            ]
+            ],
+            "_publisher_id": "dedad572-7559-450e-9ad5-f064c5edce67"
           },
           {
             "id": "2cd9cd0c-8038-4767-b9b0-57ac6011503e",
             "name": "L04: Phoenix i Guardrails",
-            "description": "<div class=\"bn-block-group\" data-node-type=\"blockGroup\"><div class=\"bn-block-outer\" data-id=\"ab65422093750dc9-0\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"ab65422093750dc9-0\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"paragraph\"><p class=\"bn-inline-content\">Co zrobić, gdy AI udzieli błędnej odpowiedzi? Jak sprawdzić, co właściwie poszło nie tak, i dopilnować, żeby wrażliwe dane nie trafiały do modelu? Przyjrzymy się tracingowi w Phoenixie i zabezpieczeniom Presidio, które pomagają zapanować nad tym, co dzieje się między aplikacją a LLM-em.</p></div></div></div><div class=\"bn-block-outer\" data-id=\"ab65422093750dc9-1\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"ab65422093750dc9-1\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"paragraph\"><p class=\"bn-inline-content\"> </p></div></div></div><div class=\"bn-block-outer\" data-id=\"ab65422093750dc9-2\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"ab65422093750dc9-2\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"paragraph\"><p class=\"bn-inline-content\"><strong>Do zrobienia:</strong> Poeksperymentuj z ustawieniami tracingu i spanów. Sprawdź, jak zmieniają się dane w Phoenixie, kiedy pojawia się podwójne liczenie kosztów i jak działają skonfigurowane guardraile.</p></div></div></div><div class=\"bn-block-outer\" data-id=\"ab65422093750dc9-3\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"ab65422093750dc9-3\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"paragraph\"><p class=\"bn-inline-content\"> </p></div></div></div><div class=\"bn-block-outer\" data-id=\"ab65422093750dc9-4\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"ab65422093750dc9-4\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"heading\" data-level=\"4\"><h4 class=\"bn-inline-content\">Materiały do lekcji:</h4></div></div></div><div class=\"bn-block-outer\" data-id=\"ab65422093750dc9-5\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"ab65422093750dc9-5\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\">Repozytorium: <a href=\"https://ainaprodzie.pl/repo\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">ainaprodzie.pl/repo</a></p></div></div></div><div class=\"bn-block-outer\" data-id=\"ab65422093750dc9-6\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"ab65422093750dc9-6\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\">Phoenix lokalnie: <a href=\"http://localhost:6006\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">localhost:6006</a></p></div></div></div><div class=\"bn-block-outer\" data-id=\"ab65422093750dc9-7\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"ab65422093750dc9-7\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\">Panel LiteLLM lokalnie (logi, Guardrails, Guardrail Garden): <a href=\"http://localhost:4000/ui\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">localhost:4000/ui</a></p></div></div></div><div class=\"bn-block-outer\" data-id=\"ab65422093750dc9-8\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"ab65422093750dc9-8\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\">Dokumentacja <a href=\"https://arize.com/docs/phoenix\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Arize Phoenix</a> (tracing i observability)</p></div></div></div><div class=\"bn-block-outer\" data-id=\"ab65422093750dc9-9\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"ab65422093750dc9-9\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\">Dokumentacja <a href=\"https://microsoft.github.io/presidio/\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Microsoft Presidio</a> (wykrywanie i anonimizacja danych wrażliwych)</p></div></div></div></div>",
+            "description": "<div class=\"bn-block-group\" data-node-type=\"blockGroup\"><div class=\"bn-block-outer\" data-id=\"2ca8015aff24e05f-0\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"2ca8015aff24e05f-0\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"paragraph\"><p class=\"bn-inline-content\">Co zrobić, gdy AI udzieli błędnej odpowiedzi? Jak sprawdzić, co właściwie poszło nie tak, i dopilnować, żeby wrażliwe dane nie trafiały do modelu? Przyjrzymy się tracingowi w Phoenixie i zabezpieczeniom Presidio, które pomagają zapanować nad tym, co dzieje się między aplikacją a LLM-em.</p></div></div></div><div class=\"bn-block-outer\" data-id=\"2ca8015aff24e05f-1\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"2ca8015aff24e05f-1\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"paragraph\"><p class=\"bn-inline-content\"> </p></div></div></div><div class=\"bn-block-outer\" data-id=\"2ca8015aff24e05f-2\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"2ca8015aff24e05f-2\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"paragraph\"><p class=\"bn-inline-content\"><strong>Do zrobienia:</strong> Poeksperymentuj z ustawieniami tracingu i spanów. Sprawdź, jak zmieniają się dane w Phoenixie, kiedy pojawia się podwójne liczenie kosztów i jak działają skonfigurowane guardraile.</p></div></div></div><div class=\"bn-block-outer\" data-id=\"2ca8015aff24e05f-3\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"2ca8015aff24e05f-3\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"paragraph\"><p class=\"bn-inline-content\"> </p></div></div></div><div class=\"bn-block-outer\" data-id=\"2ca8015aff24e05f-4\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"2ca8015aff24e05f-4\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"heading\" data-level=\"4\"><h4 class=\"bn-inline-content\">Materiały do lekcji:</h4></div></div></div><div class=\"bn-block-outer\" data-id=\"2ca8015aff24e05f-5\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"2ca8015aff24e05f-5\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\"><a href=\"https://ainaprodzie.pl/repo\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Repozytorium</a></p></div></div></div><div class=\"bn-block-outer\" data-id=\"2ca8015aff24e05f-6\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"2ca8015aff24e05f-6\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\"><a href=\"http://localhost:6006\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Phoenix lokalnie</a></p></div></div></div><div class=\"bn-block-outer\" data-id=\"2ca8015aff24e05f-7\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"2ca8015aff24e05f-7\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\"><a href=\"http://localhost:4000/ui\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Panel LiteLLM lokalnie</a> (logi, Guardrails, Guardrail Garden)</p></div></div></div><div class=\"bn-block-outer\" data-id=\"2ca8015aff24e05f-8\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"2ca8015aff24e05f-8\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\">Dokumentacja <a href=\"https://arize.com/docs/phoenix\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Arize Phoenix</a> (tracing i observability)</p></div></div></div><div class=\"bn-block-outer\" data-id=\"2ca8015aff24e05f-9\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"2ca8015aff24e05f-9\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\">Dokumentacja <a href=\"https://microsoft.github.io/presidio/\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Microsoft Presidio</a> (wykrywanie i anonimizacja danych wrażliwych)</p></div></div></div></div>",
             "video_drive_id": "1V8f8rrdz5fcsT8zx3qirV-3rEknI-1_K",
             "documents": [
               {
@@ -27028,13 +27169,32 @@
                 "drive_id": "1njNWgZ-CUYdH0kwHU9dzqOuUj8Gg4GnV",
                 "mime": "application/pdf",
                 "_source_id": "ec91ffd5-b310-4c4c-b13c-c44ee3a809f7"
+              },
+              {
+                "name": "ANP_M01L04.mp3",
+                "drive_id": "1k688gBkw4WRbYlHoq3O4fzYhazhVLIbA",
+                "mime": "audio/mpeg",
+                "_source_id": "6ed4725b-9fa8-4e05-92ad-847d1c76e0f6"
+              },
+              {
+                "name": "ANP_M01L04_prezentacja.pdf",
+                "drive_id": "1gJ5PBd1ia-x_9oe8xsIbljX1in2-yfBj",
+                "mime": "application/pdf",
+                "_source_id": "f73e63dc-8c2c-4e7f-81ff-cad815e69dcd"
+              },
+              {
+                "name": "ANP_M01L04_transkrypcja.pdf",
+                "drive_id": "1uQ-Y4Z6J231aFob6bUQXwPzbNs03iu08",
+                "mime": "application/pdf",
+                "_source_id": "f070d791-e305-458e-b393-9b535f0cc6dd"
               }
-            ]
+            ],
+            "_publisher_id": "2cd9cd0c-8038-4767-b9b0-57ac6011503e"
           },
           {
             "id": "ac5cd292-266c-4334-84f3-45fff906bb15",
             "name": "L05: Integracja ze stosem",
-            "description": "<div class=\"bn-block-group\" data-node-type=\"blockGroup\"><div class=\"bn-block-outer\" data-id=\"59e93b80d85faeab-0\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"59e93b80d85faeab-0\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"paragraph\"><p class=\"bn-inline-content\">Czas połączyć wszystkie elementy w działającą całość. Retrofit zacznie rozmawiać z modelem, a Ty zobaczysz, jak wygląda taka integracja w praktyce. Przyjrzymy się też timeoutom, ponowieniom i obsłudze błędów, żeby całość działała poprawnie również w przypadku awarii.</p></div></div></div><div class=\"bn-block-outer\" data-id=\"0847f83d-d707-4e64-b365-35f2fc60e4cb\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"0847f83d-d707-4e64-b365-35f2fc60e4cb\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"paragraph\"><p class=\"bn-inline-content\"><span class=\"ProseMirror-trailingBreak\" style=\"display: inline-block;\"></span></p></div></div></div><div class=\"bn-block-outer\" data-id=\"61a7c724-19fb-4fdd-863e-649f3b4b3c1a\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"61a7c724-19fb-4fdd-863e-649f3b4b3c1a\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"paragraph\"><p class=\"bn-inline-content\"><strong>Do zrobienia:</strong> Uruchom cały stos lokalnie i sprawdź działanie LiteLLM, Phoenixa i Presidio. Przetestuj agenta z różnymi modelami oraz działanie guardraili.</p></div></div></div><div class=\"bn-block-outer\" data-id=\"9f10d849-688b-4970-9038-552fb461f6de\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"9f10d849-688b-4970-9038-552fb461f6de\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"paragraph\"><p class=\"bn-inline-content\"><strong>Dla chętnych:</strong> Spróbuj dodać minimalny stos AI do własnej aplikacji.</p></div></div></div><div class=\"bn-block-outer\" data-id=\"7bd0372f-5f94-4905-a830-09681395f5b4\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"7bd0372f-5f94-4905-a830-09681395f5b4\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"paragraph\"><p class=\"bn-inline-content\"><span class=\"ProseMirror-trailingBreak\" style=\"display: inline-block;\"></span></p></div></div></div><div class=\"bn-block-outer\" data-id=\"59e93b80d85faeab-1\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"59e93b80d85faeab-1\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"heading\" data-level=\"4\"><h4 class=\"bn-inline-content\">Materiały do lekcji:</h4></div></div></div><div class=\"bn-block-outer\" data-id=\"59e93b80d85faeab-2\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"59e93b80d85faeab-2\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\">Repozytorium: <a href=\"https://ainaprodzie.pl/repo\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">ainaprodzie.pl/repo</a></p></div></div></div><div class=\"bn-block-outer\" data-id=\"59e93b80d85faeab-3\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"59e93b80d85faeab-3\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\">Phoenix lokalnie (w przeglądarce): <a href=\"http://localhost:6006\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">localhost:6006</a></p></div></div></div><div class=\"bn-block-outer\" data-id=\"59e93b80d85faeab-4\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"59e93b80d85faeab-4\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\">LiteLLM UI lokalnie (login admin, hasło sk-retrofit-dev): localhost:4000/ui</p></div></div></div><div class=\"bn-block-outer\" data-id=\"59e93b80d85faeab-5\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"59e93b80d85faeab-5\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\">Sprawdzenie, czy działa LiteLLM: /health/readiness</p></div></div></div><div class=\"bn-block-outer\" data-id=\"59e93b80d85faeab-6\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"59e93b80d85faeab-6\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\">Sprawdzenie, czy działa Presidio: /health</p></div></div></div><div class=\"bn-block-outer\" data-id=\"59e93b80d85faeab-7\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"59e93b80d85faeab-7\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\">Utworzenie klucza aplikacji w LiteLLM (master key): POST /key/generate</p></div></div></div><div class=\"bn-block-outer\" data-id=\"59e93b80d85faeab-8\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"59e93b80d85faeab-8\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\">Omawiane biblioteki: </p></div><div class=\"bn-block-group\" data-node-type=\"blockGroup\"><div class=\"bn-block-outer\" data-id=\"8a5e1522-0e66-4fe2-a563-b409e0f5db8e\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"8a5e1522-0e66-4fe2-a563-b409e0f5db8e\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\"><a href=\"https://docs.spring.io/spring-ai/reference/api/\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Spring AI</a></p></div></div></div><div class=\"bn-block-outer\" data-id=\"e052ab90-60e3-485f-a062-078b5f1736cb\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"e052ab90-60e3-485f-a062-078b5f1736cb\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\"><a href=\"https://learn.microsoft.com/en-us/dotnet/ai/microsoft-extensions-ai\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Microsoft.Extensions.AI</a></p></div></div></div><div class=\"bn-block-outer\" data-id=\"44deb93d-2811-45f6-944a-d8375805ec20\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"44deb93d-2811-45f6-944a-d8375805ec20\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\"><a href=\"https://ai-sdk.dev/docs/introduction\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">AI SDK</a></p></div></div></div><div class=\"bn-block-outer\" data-id=\"167b06b3-4caf-408d-a9a9-0d27d7e04f27\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"167b06b3-4caf-408d-a9a9-0d27d7e04f27\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\"><a href=\"https://pydantic.dev/docs/ai/overview/\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Pydantic AI</a></p></div></div></div></div></div></div><div class=\"bn-block-outer\" data-id=\"47bfb2a4-1b96-4630-9637-c54dc77a0758\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"47bfb2a4-1b96-4630-9637-c54dc77a0758\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"paragraph\"><p class=\"bn-inline-content\"><span class=\"ProseMirror-trailingBreak\" style=\"display: inline-block;\"></span></p></div></div></div></div>",
+            "description": "<div class=\"bn-block-group\" data-node-type=\"blockGroup\"><div class=\"bn-block-outer\" data-id=\"3ab573a52efc94ff-0\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"3ab573a52efc94ff-0\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"paragraph\"><p class=\"bn-inline-content\">Czas połączyć wszystkie elementy w działającą całość. Retrofit zacznie rozmawiać z modelem, a Ty zobaczysz, jak wygląda taka integracja w praktyce. Przyjrzymy się też timeoutom, ponowieniom i obsłudze błędów, żeby całość działała poprawnie również w przypadku awarii.</p></div></div></div><div class=\"bn-block-outer\" data-id=\"3ab573a52efc94ff-1\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"3ab573a52efc94ff-1\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"paragraph\"><p class=\"bn-inline-content\"> </p></div></div></div><div class=\"bn-block-outer\" data-id=\"3ab573a52efc94ff-2\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"3ab573a52efc94ff-2\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"paragraph\"><p class=\"bn-inline-content\"><strong>Do zrobienia:</strong> Uruchom cały stos lokalnie i sprawdź działanie LiteLLM, Phoenixa i Presidio. Przetestuj agenta z różnymi modelami oraz działanie guardraili.</p></div></div></div><div class=\"bn-block-outer\" data-id=\"3ab573a52efc94ff-3\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"3ab573a52efc94ff-3\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"paragraph\"><p class=\"bn-inline-content\"><strong>Dla chętnych:</strong> Spróbuj dodać minimalny stos AI do własnej aplikacji.</p></div></div></div><div class=\"bn-block-outer\" data-id=\"3ab573a52efc94ff-4\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"3ab573a52efc94ff-4\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"paragraph\"><p class=\"bn-inline-content\"> </p></div></div></div><div class=\"bn-block-outer\" data-id=\"3ab573a52efc94ff-5\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"3ab573a52efc94ff-5\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"heading\" data-level=\"4\"><h4 class=\"bn-inline-content\">Materiały do lekcji:</h4></div></div></div><div class=\"bn-block-outer\" data-id=\"3ab573a52efc94ff-6\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"3ab573a52efc94ff-6\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\"><a href=\"https://ainaprodzie.pl/repo\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Repozytorium</a></p></div></div></div><div class=\"bn-block-outer\" data-id=\"3ab573a52efc94ff-7\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"3ab573a52efc94ff-7\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\"><a href=\"http://localhost:6006\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Phoenix lokalnie</a> (w przeglądarce)</p></div></div></div><div class=\"bn-block-outer\" data-id=\"3ab573a52efc94ff-8\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"3ab573a52efc94ff-8\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\"><a href=\"http://localhost:4000/ui\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">LiteLLM UI lokalnie</a> (login admin, hasło <code>sk-retrofit-dev</code>)</p></div></div></div><div class=\"bn-block-outer\" data-id=\"3ab573a52efc94ff-9\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"3ab573a52efc94ff-9\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\">Sprawdzenie, czy działa LiteLLM: <code>/health/readiness</code></p></div></div></div><div class=\"bn-block-outer\" data-id=\"3ab573a52efc94ff-10\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"3ab573a52efc94ff-10\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\">Sprawdzenie, czy działa Presidio: <code>/health</code></p></div></div></div><div class=\"bn-block-outer\" data-id=\"3ab573a52efc94ff-11\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"3ab573a52efc94ff-11\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\">Utworzenie klucza aplikacji w LiteLLM (master key): <code>POST /key/generate</code></p></div></div></div><div class=\"bn-block-outer\" data-id=\"3ab573a52efc94ff-12\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"3ab573a52efc94ff-12\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\">Omawiane biblioteki:</p></div><div class=\"bn-block-group\" data-node-type=\"blockGroup\"><div class=\"bn-block-outer\" data-id=\"3ab573a52efc94ff-13\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"3ab573a52efc94ff-13\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\"><a href=\"https://docs.spring.io/spring-ai/reference/api/\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Spring AI</a></p></div></div></div><div class=\"bn-block-outer\" data-id=\"3ab573a52efc94ff-14\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"3ab573a52efc94ff-14\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\"><a href=\"https://learn.microsoft.com/en-us/dotnet/ai/microsoft-extensions-ai\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Microsoft.Extensions.AI</a></p></div></div></div><div class=\"bn-block-outer\" data-id=\"3ab573a52efc94ff-15\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"3ab573a52efc94ff-15\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\"><a href=\"https://ai-sdk.dev/docs/introduction\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">AI SDK</a></p></div></div></div><div class=\"bn-block-outer\" data-id=\"3ab573a52efc94ff-16\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"3ab573a52efc94ff-16\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\"><a href=\"https://pydantic.dev/docs/ai/overview/\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Pydantic AI</a></p></div></div></div></div></div></div><div class=\"bn-block-outer\" data-id=\"null\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"null\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"paragraph\"><p class=\"bn-inline-content\"><span class=\"ProseMirror-trailingBreak\" style=\"display: inline-block;\"></span></p></div></div></div></div>",
             "video_drive_id": "1kBrQvj1BgEZtP-Yyo7Xi6KGdhm6wFaaF",
             "documents": [
               {
@@ -27054,8 +27214,27 @@
                 "drive_id": "1ENMktpplfGQFRX3Z6S7oI7uoT5ujIFbQ",
                 "mime": "application/pdf",
                 "_source_id": "99ac62a2-46c5-4b4b-88fb-8ef4f21fac11"
+              },
+              {
+                "name": "ANP_M01L05.mp3",
+                "drive_id": "1i_B-5e7iQ4IQDoS72ydT1XI9z-oxpcFw",
+                "mime": "audio/mpeg",
+                "_source_id": "a4b34216-b118-48b7-b317-c09268da62ee"
+              },
+              {
+                "name": "ANP_M01L05_prezentacja.pdf",
+                "drive_id": "1rkxbDzUkz62eOvcoPMcshH4zaZHcbs4i",
+                "mime": "application/pdf",
+                "_source_id": "828f5ea3-dde6-4686-b0cb-07de179e90df"
+              },
+              {
+                "name": "ANP_M01L05_transkrypcja.pdf",
+                "drive_id": "1JtoUBnq240vyKh36PhcM3Bc95OYwanUr",
+                "mime": "application/pdf",
+                "_source_id": "9c383f15-756d-4fd9-bd91-4eed5a5b8b90"
               }
-            ]
+            ],
+            "_publisher_id": "ac5cd292-266c-4334-84f3-45fff906bb15"
           },
           {
             "id": "aa43f944-73db-4291-9b59-2f3f4be09bfd",
@@ -27277,14 +27456,428 @@
                   ]
                 }
               ]
-            }
+            },
+            "_publisher_id": "aa43f944-73db-4291-9b59-2f3f4be09bfd"
           },
           {
             "id": "0e98c82f-8036-4d2b-a6bb-857eede664db",
             "name": "Q&A #1: 23.11 20:00",
-            "description": "",
+            "description": "<p><a href=\"https://www.youtube.com/watch?v=oZaWXhd8YN4\">Obejrzyj na YouTube</a></p>\n<div class=\"bn-block-group\" data-node-type=\"blockGroup\"><div class=\"bn-block-outer\" data-id=\"a5c82733cc39a776-0\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"a5c82733cc39a776-0\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"heading\" data-level=\"4\"><h4 class=\"bn-inline-content\">Co znajdziesz w nagraniu:</h4></div></div></div><div class=\"bn-block-outer\" data-id=\"a5c82733cc39a776-1\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"a5c82733cc39a776-1\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\"><strong>LiteLLM</strong> - co warto o nim wiedzieć, jakie ma ograniczenia i czy warto go stosować przy dostępie do tylko jednego modelu.</p></div></div></div><div class=\"bn-block-outer\" data-id=\"a5c82733cc39a776-2\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"a5c82733cc39a776-2\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\"><strong>Monitorowanie kosztów</strong> - aktualizacja cenników, podwójne naliczanie kosztów, rozliczanie fallbacków i konfiguracja własnych stawek.</p></div></div></div><div class=\"bn-block-outer\" data-id=\"a5c82733cc39a776-3\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"a5c82733cc39a776-3\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\"><strong>LiteLLM na produkcji</strong> - aktualizacje, wersjonowanie, licencjonowanie, skalowanie i rozdzielanie środowisk.</p></div></div></div><div class=\"bn-block-outer\" data-id=\"a5c82733cc39a776-4\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"a5c82733cc39a776-4\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\"><strong>Bezpieczeństwo danych</strong> - ryzyko korzystania z zewnętrznych routerów AI, wybór dostawców i wykorzystanie AWS Bedrock oraz Vertex AI.</p></div></div></div><div class=\"bn-block-outer\" data-id=\"a5c82733cc39a776-5\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"a5c82733cc39a776-5\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\"><strong>Modele lokalne</strong> - wyzwania związane z wydajnością i skalowaniem.</p></div></div></div><div class=\"bn-block-outer\" data-id=\"a5c82733cc39a776-6\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"a5c82733cc39a776-6\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\"><strong>Praca z agentami kodującymi</strong> - Claude Code, Maister, OpenCode, wykorzystanie repozytoriów i kodu źródłowego bibliotek.</p></div></div></div><div class=\"bn-block-outer\" data-id=\"a5c82733cc39a776-7\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"a5c82733cc39a776-7\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\"><strong>Vibe coding w organizacji</strong> - podział odpowiedzialności między biznesem a IT.</p></div></div></div><div class=\"bn-block-outer\" data-id=\"a5c82733cc39a776-8\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"a5c82733cc39a776-8\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\"><strong>Rozbudowa Retrofitu</strong> - jak eksperymentować z AI, jeśli nie masz własnej aplikacji produkcyjnej.</p></div></div></div><div class=\"bn-block-outer\" data-id=\"0fea1cdd-2774-4b8c-b253-ee62cf64aa5d\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"0fea1cdd-2774-4b8c-b253-ee62cf64aa5d\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"paragraph\"><p class=\"bn-inline-content\"><span class=\"ProseMirror-trailingBreak\" style=\"display: inline-block;\"></span></p></div></div></div><div class=\"bn-block-outer\" data-id=\"a5c82733cc39a776-9\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"a5c82733cc39a776-9\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"heading\" data-level=\"4\"><h4 class=\"bn-inline-content\">Przydatne materiały:</h4></div></div></div><div class=\"bn-block-outer\" data-id=\"a5c82733cc39a776-10\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"a5c82733cc39a776-10\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\"><a href=\"https://ainaprodzie.pl/repo\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Repozytorium AI na Prodzie</a></p></div></div></div><div class=\"bn-block-outer\" data-id=\"a5c82733cc39a776-11\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"a5c82733cc39a776-11\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\"><a href=\"https://arize.com/docs/phoenix/tracing/how-to-tracing/cost-tracking\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Phoenix - monitorowanie kosztów</a></p></div></div></div><div class=\"bn-block-outer\" data-id=\"a5c82733cc39a776-12\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"a5c82733cc39a776-12\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\"><a href=\"https://docs.litellm.ai/docs/proxy/custom_pricing\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">LiteLLM - konfiguracja własnych cenników</a></p></div></div></div><div class=\"bn-block-outer\" data-id=\"a5c82733cc39a776-13\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"a5c82733cc39a776-13\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\"><a href=\"https://docs.litellm.ai/docs/proxy/response_headers\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">LiteLLM - nagłówki odpowiedzi</a></p></div></div></div><div class=\"bn-block-outer\" data-id=\"a5c82733cc39a776-14\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"a5c82733cc39a776-14\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\"><a href=\"https://github.com/SkillPanel/maister\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Maister - repozytorium</a></p></div></div></div></div>",
             "video_drive_id": null,
-            "documents": []
+            "documents": [
+              {
+                "name": "ANP_M01LIVE_transkrypcja.pdf",
+                "drive_id": "18R0xkQi0_JTWYj-H90KZhF9cOk0zbpPG",
+                "mime": "application/pdf",
+                "_source_id": "46114aff-f849-432b-a365-f2d93be29fc8"
+              }
+            ],
+            "_publisher_id": "0e98c82f-8036-4d2b-a6bb-857eede664db"
+          }
+        ]
+      },
+      {
+        "id": "bdb57645-fead-44b5-b9fc-39c9a9c1b499",
+        "name": "M02 - Asystent informacyjny",
+        "posts": [
+          {
+            "id": "681b6303-8abc-41aa-85e4-fc4ac55d6859",
+            "name": "L01: Dane dla asystenta",
+            "description": "<div class=\"bn-block-group\" data-node-type=\"blockGroup\"><div class=\"bn-block-outer\" data-id=\"0fde123b322ea3ab-0\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"0fde123b322ea3ab-0\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"paragraph\"><p class=\"bn-inline-content\">Nasz asystent potrzebuje dostępu do danych z aplikacji. Zobaczysz, kiedy warto przekazywać je bezpośrednio w prompcie, a kiedy lepiej wykorzystać tool calling. Przyjrzymy się też temu, jak udostępniać modelowi dane bez obchodzenia istniejących uprawnień użytkowników.</p></div></div></div><div class=\"bn-block-outer\" data-id=\"0fde123b322ea3ab-1\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"0fde123b322ea3ab-1\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"paragraph\"><p class=\"bn-inline-content\"> </p></div></div></div><div class=\"bn-block-outer\" data-id=\"0fde123b322ea3ab-2\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"0fde123b322ea3ab-2\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"paragraph\"><p class=\"bn-inline-content\"><strong>Do zrobienia:</strong> Dodaj narzędzie zwracające listę zespołów dostępnych dla zalogowanego użytkownika. Dopisz też przypadek ewaluacji, który sprawdzi, czy pytanie o zespoły wywołuje to narzędzie i czy zwracane dane są poprawne.</p></div></div></div><div class=\"bn-block-outer\" data-id=\"0fde123b322ea3ab-3\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"0fde123b322ea3ab-3\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"paragraph\"><p class=\"bn-inline-content\"> </p></div></div></div><div class=\"bn-block-outer\" data-id=\"0fde123b322ea3ab-4\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"0fde123b322ea3ab-4\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"heading\" data-level=\"4\"><h4 class=\"bn-inline-content\">Materiały do lekcji:</h4></div></div></div><div class=\"bn-block-outer\" data-id=\"0fde123b322ea3ab-5\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"0fde123b322ea3ab-5\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\"><a href=\"https://ainaprodzie.pl/repo\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Repozytorium</a></p></div></div></div><div class=\"bn-block-outer\" data-id=\"0fde123b322ea3ab-6\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"0fde123b322ea3ab-6\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\"><a href=\"http://localhost:8080\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Aplikacja Retrofit lokalnie</a></p></div></div></div><div class=\"bn-block-outer\" data-id=\"0fde123b322ea3ab-7\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"0fde123b322ea3ab-7\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\"><a href=\"http://localhost:4000/ui\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Panel LiteLLM lokalnie</a></p></div></div></div><div class=\"bn-block-outer\" data-id=\"0fde123b322ea3ab-8\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"0fde123b322ea3ab-8\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\"><a href=\"http://localhost:6006\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Phoenix lokalnie</a></p></div></div></div><div class=\"bn-block-outer\" data-id=\"0fde123b322ea3ab-9\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"0fde123b322ea3ab-9\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\">OpenAI - <a href=\"https://developers.openai.com/api/docs/guides/function-calling\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Function calling</a></p></div></div></div><div class=\"bn-block-outer\" data-id=\"0fde123b322ea3ab-10\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"0fde123b322ea3ab-10\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\">Anthropic - <a href=\"https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Tool use</a></p></div></div></div><div class=\"bn-block-outer\" data-id=\"0fde123b322ea3ab-11\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"0fde123b322ea3ab-11\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\">Gemini - <a href=\"https://ai.google.dev/gemini-api/docs/function-calling\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Function calling</a></p></div></div></div><div class=\"bn-block-outer\" data-id=\"0fde123b322ea3ab-12\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"0fde123b322ea3ab-12\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\"><a href=\"https://json-schema.org/\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">JSON Schema</a></p></div></div></div></div>",
+            "video_drive_id": "1Hpz4r4jZj0r7h3wYFWDR1nCracl2YCdo",
+            "documents": [
+              {
+                "name": "ANP_M02L01.mp3",
+                "drive_id": "1E3UMxD4s1oZCn5y48iQvHUmu3_8Wm5Ii",
+                "mime": "audio/mpeg",
+                "_source_id": "980f6d6d-74a3-400f-b2ed-582e9d889ee6"
+              },
+              {
+                "name": "ANP_M02L01_prezentacja.pdf",
+                "drive_id": "1_hpPEH9nz2b2jOxc0P6yaEz0Bg9030t8",
+                "mime": "application/pdf",
+                "_source_id": "42daaa22-c6f2-4006-b15d-70f08546fc88"
+              },
+              {
+                "name": "ANP_M02L01_transkrypcja.pdf",
+                "drive_id": "1qLCTslkuD6CK-MD_MMsPaWAD2POG_2Kz",
+                "mime": "application/pdf",
+                "_source_id": "8155033e-fc0f-4356-88cb-8918b460c120"
+              },
+              {
+                "name": "ANP_M02_wszystkie_mp3.zip",
+                "drive_id": "1OezZZVXc3dgCFHZLLAvv6abVdOIg4xLf",
+                "mime": "application/zip",
+                "_source_id": "27fd2e28-484d-4b23-b1fb-6b8539f5b58d"
+              },
+              {
+                "name": "ANP_M02_wszystkie_prezentacje.zip",
+                "drive_id": "17fXuK9gYbrcv_Vp9592brgFoDoNCiNq7",
+                "mime": "application/zip",
+                "_source_id": "529ddd01-29f9-4a92-bbc2-159993af58fc"
+              },
+              {
+                "name": "ANP_M02_wszystkie_transkrypcje.zip",
+                "drive_id": "1wbuEJ5YEUA9frN4z8QynvkO7vPCqQbeF",
+                "mime": "application/zip",
+                "_source_id": "d0c9c57a-a789-40a0-b46c-7ad29ca8655b"
+              },
+              {
+                "name": "ANP_M02_transkrypcje.md",
+                "drive_id": "1eHJKZ7vBN4_JEQy9go8QUd1ngiDdF9BG",
+                "mime": "text/markdown",
+                "_source_id": "478ed62b-3502-4c37-a9cb-8067ef5936c9"
+              }
+            ]
+          },
+          {
+            "id": "929826b3-87b3-4065-9e8a-77023e3d869b",
+            "name": "L02: Dane osobowe",
+            "description": "<div class=\"bn-block-group\" data-node-type=\"blockGroup\"><div class=\"bn-block-outer\" data-id=\"f570652757f7fafe-0\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"f570652757f7fafe-0\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"paragraph\"><p class=\"bn-inline-content\">Porównamy trzy sposoby ochrony danych osobowych: wykorzystanie identyfikatorów, maskowanie w aplikacji i maskowanie w bramce. Poznasz też wyniki naszych ewaluacji dotyczących poprawności obsługi różnych formatów identyfikatorów przez modele oraz kosztów ich wykorzystania.</p></div></div></div><div class=\"bn-block-outer\" data-id=\"f570652757f7fafe-1\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"f570652757f7fafe-1\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"paragraph\"><p class=\"bn-inline-content\"> </p></div></div></div><div class=\"bn-block-outer\" data-id=\"f570652757f7fafe-2\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"f570652757f7fafe-2\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"heading\" data-level=\"4\"><h4 class=\"bn-inline-content\">Materiały do lekcji:</h4></div></div></div><div class=\"bn-block-outer\" data-id=\"f570652757f7fafe-3\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"f570652757f7fafe-3\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\"><a href=\"https://ainaprodzie.pl/repo\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Repozytorium</a> (konfiguracja guardraili w <code>litellm/config.yaml</code>)</p></div></div></div><div class=\"bn-block-outer\" data-id=\"f570652757f7fafe-4\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"f570652757f7fafe-4\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\"><a href=\"http://localhost:8080\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Aplikacja Retrofit lokalnie</a> (ustawienia maskowania danych osobowych)</p></div></div></div><div class=\"bn-block-outer\" data-id=\"f570652757f7fafe-5\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"f570652757f7fafe-5\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\"><a href=\"http://localhost:4000/ui\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Panel LiteLLM lokalnie</a></p></div></div></div><div class=\"bn-block-outer\" data-id=\"f570652757f7fafe-6\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"f570652757f7fafe-6\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\"><a href=\"https://microsoft.github.io/presidio/\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Dokumentacja Microsoft Presidio</a></p></div></div></div><div class=\"bn-block-outer\" data-id=\"f570652757f7fafe-7\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"f570652757f7fafe-7\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\">LiteLLM - <a href=\"https://docs.litellm.ai/docs/proxy/guardrails/pii_masking_v2\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Maskowanie danych osobowych</a></p></div></div></div><div class=\"bn-block-outer\" data-id=\"f570652757f7fafe-8\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"f570652757f7fafe-8\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\"><a href=\"https://datatracker.ietf.org/doc/html/rfc9562\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">RFC 9562 - specyfikacja UUID</a></p></div></div></div></div>",
+            "video_drive_id": "1bzbkZegb3ltK-aC8Wpm-WaXqaMj3amoX",
+            "documents": [
+              {
+                "name": "ANP_M02L02.mp3",
+                "drive_id": "1wSRCkdw62oTQQcWEa9iKyMZz1Ct1lxB6",
+                "mime": "audio/mpeg",
+                "_source_id": "a791d716-c374-4a2e-8372-d7f14e5d864a"
+              },
+              {
+                "name": "ANP_M02L02_prezentacja.pdf",
+                "drive_id": "1Kqzg7sQuHMOdAYHMKIHEbrYSBzQsx0hk",
+                "mime": "application/pdf",
+                "_source_id": "4796a1f1-6059-47dc-9cfc-0a63956f3aab"
+              },
+              {
+                "name": "ANP_M02L02_transkrypcja.pdf",
+                "drive_id": "1UtLcg1hHV1g2ii5iwM_Cy22jRPAxjUYX",
+                "mime": "application/pdf",
+                "_source_id": "0fc0fcc5-ff65-44dd-b142-43d75e227b64"
+              }
+            ]
+          },
+          {
+            "id": "a418b638-3a12-413a-a04e-1bdf6b41971b",
+            "name": "L03: Streaming odpowiedzi",
+            "description": "<div class=\"bn-block-group\" data-node-type=\"blockGroup\"><div class=\"bn-block-outer\" data-id=\"c3ea5fb3311abe1e-0\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"c3ea5fb3311abe1e-0\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"paragraph\"><p class=\"bn-inline-content\">W tej lekcji zajmiemy się strumieniowaniem odpowiedzi za pomocą Server-Sent Events (SSE). Na przykładzie Retrofitu prześledzimy komunikację między modelem, backendem i przeglądarką, w tym obsługę błędów i przerywanie generowania odpowiedzi.</p></div></div></div><div class=\"bn-block-outer\" data-id=\"c3ea5fb3311abe1e-1\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"c3ea5fb3311abe1e-1\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"paragraph\"><p class=\"bn-inline-content\"> </p></div></div></div><div class=\"bn-block-outer\" data-id=\"c3ea5fb3311abe1e-2\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"c3ea5fb3311abe1e-2\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"paragraph\"><p class=\"bn-inline-content\"><strong>Do zrobienia:</strong> Jeśli w pierwszej lekcji tego modułu (Dane dla asystenta) udało Ci się dodać narzędzie <code>getTeams</code>, uzupełnij czat o komunikat informujący użytkownika o jego wywołaniu.</p></div></div></div><div class=\"bn-block-outer\" data-id=\"c3ea5fb3311abe1e-3\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"c3ea5fb3311abe1e-3\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"paragraph\"><p class=\"bn-inline-content\"> </p></div></div></div><div class=\"bn-block-outer\" data-id=\"c3ea5fb3311abe1e-4\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"c3ea5fb3311abe1e-4\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"heading\" data-level=\"4\"><h4 class=\"bn-inline-content\">Materiały do lekcji:</h4></div></div></div><div class=\"bn-block-outer\" data-id=\"c3ea5fb3311abe1e-5\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"c3ea5fb3311abe1e-5\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\"><a href=\"https://ainaprodzie.pl/repo\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Repozytorium</a></p></div></div></div><div class=\"bn-block-outer\" data-id=\"c3ea5fb3311abe1e-6\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"c3ea5fb3311abe1e-6\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\"><a href=\"http://localhost:8080\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Aplikacja Retrofit lokalnie</a></p></div></div></div><div class=\"bn-block-outer\" data-id=\"c3ea5fb3311abe1e-7\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"c3ea5fb3311abe1e-7\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\">MDN - <a href=\"https://developer.mozilla.org/en-US/docs/Web/API/Server-sent_events/Using_server-sent_events\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Server-Sent Events</a></p></div></div></div><div class=\"bn-block-outer\" data-id=\"c3ea5fb3311abe1e-8\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"c3ea5fb3311abe1e-8\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\">MDN - <a href=\"https://developer.mozilla.org/en-US/docs/Web/API/Streams_API/Using_readable_streams\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">ReadableStream</a></p></div></div></div><div class=\"bn-block-outer\" data-id=\"c3ea5fb3311abe1e-9\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"c3ea5fb3311abe1e-9\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\">Spring AI - <a href=\"https://docs.spring.io/spring-ai/reference/api/advisors.html\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Advisors</a></p></div></div></div><div class=\"bn-block-outer\" data-id=\"c3ea5fb3311abe1e-10\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"c3ea5fb3311abe1e-10\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\">OpenAI - <a href=\"https://developers.openai.com/api/docs/guides/streaming-responses\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Streaming odpowiedzi</a></p></div></div></div><div class=\"bn-block-outer\" data-id=\"c3ea5fb3311abe1e-11\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"c3ea5fb3311abe1e-11\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\">Nginx - <a href=\"https://nginx.org/en/docs/http/ngx_http_proxy_module.html\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Konfiguracja proxy</a> (<code>proxy_buffering</code>, <code>proxy_read_timeout</code>)</p></div></div></div></div>",
+            "video_drive_id": "1WcwJGLaQCxHRrKTq1Sv4PExkXBVS6b0-",
+            "documents": [
+              {
+                "name": "ANP_M02L03.mp3",
+                "drive_id": "1fhcb9ezchTIl9Yg6dkCFlHMyiOLHpARf",
+                "mime": "audio/mpeg",
+                "_source_id": "8b2a84ac-85e4-451c-a71a-d403c86b9bd1"
+              },
+              {
+                "name": "ANP_M02L03_prezentacja.pdf",
+                "drive_id": "1xrO5s66WEW9INEi2_OYl9MsREbpoOZ5m",
+                "mime": "application/pdf",
+                "_source_id": "25d64a93-2396-4e38-8a31-730095b84e1b"
+              },
+              {
+                "name": "ANP_M02L03_transkrypcja.pdf",
+                "drive_id": "1USYOfthGtFzLiXvV6lztGMBZxojxfI7W",
+                "mime": "application/pdf",
+                "_source_id": "590b5c33-fa4e-45f1-b1a7-484d304b868e"
+              }
+            ]
+          },
+          {
+            "id": "45d9f46f-b75c-4999-a35f-41748c16a037",
+            "name": "L04: Pierwsze ewaluacje",
+            "description": "<div class=\"bn-block-group\" data-node-type=\"blockGroup\"><div class=\"bn-block-outer\" data-id=\"3534592019d974f3-0\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"3534592019d974f3-0\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"paragraph\"><p class=\"bn-inline-content\">Jak sprawdzić, czy zmiana promptu lub modelu nie pogorszyła działania asystenta? Dowiesz się, jak przygotowywać przypadki ewaluacji, co warto w nich sprawdzać, kiedy je uruchamiać i jak interpretować wyniki.</p></div></div></div><div class=\"bn-block-outer\" data-id=\"3534592019d974f3-1\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"3534592019d974f3-1\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"paragraph\"><p class=\"bn-inline-content\"> </p></div></div></div><div class=\"bn-block-outer\" data-id=\"3534592019d974f3-2\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"3534592019d974f3-2\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"paragraph\"><p class=\"bn-inline-content\"><strong>Do zrobienia:</strong> Dopisz kilka przypadków ewaluacji dla swojego asystenta, w tym przynajmniej jeden sprawdzający bezpieczeństwo i jeden sprawdzający odmowę prośby, której asystent nie może spełnić (np. zamknięcia zgłoszenia).</p></div></div></div><div class=\"bn-block-outer\" data-id=\"3534592019d974f3-3\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"3534592019d974f3-3\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"paragraph\"><p class=\"bn-inline-content\"> </p></div></div></div><div class=\"bn-block-outer\" data-id=\"3534592019d974f3-4\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"3534592019d974f3-4\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"heading\" data-level=\"4\"><h4 class=\"bn-inline-content\">Materiały do lekcji:</h4></div></div></div><div class=\"bn-block-outer\" data-id=\"3534592019d974f3-5\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"3534592019d974f3-5\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\"><a href=\"https://ainaprodzie.pl/repo\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Repozytorium</a></p></div></div></div><div class=\"bn-block-outer\" data-id=\"3534592019d974f3-6\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"3534592019d974f3-6\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\">Uruchomienie pojedynczego przypadku ewaluacji: <code>./mvnw test -Peval -Dtest='ChatEval#case3*'</code></p></div></div></div><div class=\"bn-block-outer\" data-id=\"3534592019d974f3-7\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"3534592019d974f3-7\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\">Uruchomienie ewaluacji na innym modelu: <code>CHAT_MODEL=chat-anthropic ./mvnw test -Peval -Dtest=ChatEval</code></p></div></div></div><div class=\"bn-block-outer\" data-id=\"3534592019d974f3-8\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"3534592019d974f3-8\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\">Raport z ewaluacji: <code>target/chat-eval-report.md</code></p></div></div></div><div class=\"bn-block-outer\" data-id=\"3534592019d974f3-9\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"3534592019d974f3-9\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\">Anthropic - <a href=\"https://www.anthropic.com/research/demystifying-evals-for-ai-agents\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Demystifying evals for AI agents</a></p></div></div></div><div class=\"bn-block-outer\" data-id=\"3534592019d974f3-10\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"3534592019d974f3-10\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\"><a href=\"https://www.promptfoo.dev/docs/intro/\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Dokumentacja promptfoo</a></p></div></div></div><div class=\"bn-block-outer\" data-id=\"3534592019d974f3-11\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"3534592019d974f3-11\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\"><a href=\"https://langfuse.com/docs/evaluation/overview\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Dokumentacja Langfuse - ewaluacje</a></p></div></div></div><div class=\"bn-block-outer\" data-id=\"3534592019d974f3-12\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"3534592019d974f3-12\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\"><a href=\"https://arize.com/docs/phoenix/evaluation/llm-evals\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Dokumentacja Arize Phoenix - ewaluacje</a></p></div></div></div></div>",
+            "video_drive_id": "182a2A_03HCwxNUBaEgjdJL2qgZHH49l2",
+            "documents": [
+              {
+                "name": "ANP_M02L04.mp3",
+                "drive_id": "1yDhRerdjrqPckch5OMpn4f0QMr1brxoE",
+                "mime": "audio/mpeg",
+                "_source_id": "6edf70dd-6b2d-4518-a28f-13a9968ca7b1"
+              },
+              {
+                "name": "ANP_M02L04_prezentacja.pdf",
+                "drive_id": "18WoJD5nW9NeT4hGUzTJPLUVGPc7o85X3",
+                "mime": "application/pdf",
+                "_source_id": "23590072-465d-4e9a-bb5b-16f0bd27b76c"
+              },
+              {
+                "name": "ANP_M02L04_transkrypcja.pdf",
+                "drive_id": "1xqRPBbK81qVnAtUtzh60jCoeFGygLG08",
+                "mime": "application/pdf",
+                "_source_id": "4672df3a-6d24-42e9-be82-ec66987d9dcb"
+              }
+            ]
+          },
+          {
+            "id": "2c8cbcba-d93b-45a6-8693-30d61ce1e01f",
+            "name": "L05: Prompt pod cache",
+            "description": "<div class=\"bn-block-group\" data-node-type=\"blockGroup\"><div class=\"bn-block-outer\" data-id=\"53dd994501083e42-0\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"53dd994501083e42-0\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"paragraph\"><p class=\"bn-inline-content\">Nawet kolejność informacji w prompcie może mieć spory wpływ na koszty korzystania z AI. Dowiesz się, jak projektować prompty z myślą o cachingu, sprawdzać jego skuteczność i zarządzać zmianami promptów tak, jak zmianami w kodzie.</p></div></div></div><div class=\"bn-block-outer\" data-id=\"53dd994501083e42-1\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"53dd994501083e42-1\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"paragraph\"><p class=\"bn-inline-content\"> </p></div></div></div><div class=\"bn-block-outer\" data-id=\"53dd994501083e42-2\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"53dd994501083e42-2\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"paragraph\"><p class=\"bn-inline-content\"><strong>Do zrobienia:</strong> Poeksperymentuj z różnymi modelami i sprawdź w LiteLLM i Phoenixie, jak wykorzystywany jest cache i jak przekłada się to na koszty.</p></div></div></div><div class=\"bn-block-outer\" data-id=\"53dd994501083e42-3\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"53dd994501083e42-3\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"paragraph\"><p class=\"bn-inline-content\"> </p></div></div></div><div class=\"bn-block-outer\" data-id=\"53dd994501083e42-4\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"53dd994501083e42-4\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"heading\" data-level=\"4\"><h4 class=\"bn-inline-content\">Materiały do lekcji:</h4></div></div></div><div class=\"bn-block-outer\" data-id=\"53dd994501083e42-5\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"53dd994501083e42-5\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\"><a href=\"https://ainaprodzie.pl/repo\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Repozytorium</a> (prompt systemowy w <code>prompts/chat-system.st</code>)</p></div></div></div><div class=\"bn-block-outer\" data-id=\"53dd994501083e42-6\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"53dd994501083e42-6\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\"><a href=\"http://localhost:4000/ui\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Panel LiteLLM lokalnie</a> (koszty, zapis i odczyt z cache'a)</p></div></div></div><div class=\"bn-block-outer\" data-id=\"53dd994501083e42-7\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"53dd994501083e42-7\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\"><a href=\"http://localhost:6006\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Phoenix lokalnie</a></p></div></div></div><div class=\"bn-block-outer\" data-id=\"53dd994501083e42-8\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"53dd994501083e42-8\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\">LiteLLM - <a href=\"https://docs.litellm.ai/docs/tutorials/prompt_caching\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Konfiguracja prompt cachingu w bramce</a></p></div></div></div><div class=\"bn-block-outer\" data-id=\"53dd994501083e42-9\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"53dd994501083e42-9\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\">Anthropic - <a href=\"https://platform.claude.com/docs/en/build-with-claude/prompt-caching\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Prompt caching</a></p></div></div></div><div class=\"bn-block-outer\" data-id=\"53dd994501083e42-10\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"53dd994501083e42-10\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\">Gemini - <a href=\"https://ai.google.dev/gemini-api/docs/caching\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Context caching</a></p></div></div></div><div class=\"bn-block-outer\" data-id=\"53dd994501083e42-11\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"53dd994501083e42-11\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\">OpenAI - <a href=\"https://developers.openai.com/api/docs/guides/prompt-caching\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Prompt caching</a></p></div></div></div><div class=\"bn-block-outer\" data-id=\"53dd994501083e42-12\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"53dd994501083e42-12\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\">Spring AI - <a href=\"https://docs.spring.io/spring-ai/reference/api/prompt.html\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Prompty i szablony</a></p></div></div></div><div class=\"bn-block-outer\" data-id=\"53dd994501083e42-13\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"53dd994501083e42-13\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\">Arize Phoenix - <a href=\"https://arize.com/docs/phoenix/prompt-engineering/how-to-prompts/tag-a-prompt\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Wersjonowanie i tagowanie promptów</a></p></div></div></div></div>",
+            "video_drive_id": "1DRe9BeaDXGIuPximuaQB1q-dtvnZwXPi",
+            "documents": [
+              {
+                "name": "ANP_M02L05.mp3",
+                "drive_id": "1QynKat5mKcFaPss-3hbtVk-1ycYPT1zV",
+                "mime": "audio/mpeg",
+                "_source_id": "ef17a81a-75c8-4e38-9072-307a8e6d46f5"
+              },
+              {
+                "name": "ANP_M02L05_prezentacja.pdf",
+                "drive_id": "1j4WZG0JBttLrEVASRdxb4gXwUX_4Jwbw",
+                "mime": "application/pdf",
+                "_source_id": "e69dc9dd-d67d-4f11-a97b-0fd40bd026c5"
+              },
+              {
+                "name": "ANP_M02L05_transkrypcja.pdf",
+                "drive_id": "1bM2zHbsWwQGF3YQKwsu7wgeVX3t9F3aW",
+                "mime": "application/pdf",
+                "_source_id": "bd991565-b54a-4654-96e0-e6f88f114e6a"
+              }
+            ]
+          },
+          {
+            "id": "e9a3bd87-3244-4898-a5f1-e836bf3020ce",
+            "name": "Quiz: moduł 2",
+            "description": "<div class=\"bn-block-group\" data-node-type=\"blockGroup\"><div class=\"bn-block-outer\" data-id=\"a0f6951073de159a-0\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"a0f6951073de159a-0\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"paragraph\"><p class=\"bn-inline-content\">Quiz z całego modułu 2: 10 pytań jednokrotnego wyboru. To sprawdzenie wiedzy, nie egzamin - nie ma progu zaliczenia, możesz podchodzić dowolną liczbę razy. Po oddaniu zobaczysz poprawne odpowiedzi z krótkim wyjaśnieniem.</p></div></div></div></div>\n<section class=\"edu2-quiz\"><h2>Pytania quizu</h2>\n<p>Próg zaliczenia: 0%.</p>\n<article><h3>Pytanie 1 — Jednokrotny wybór</h3>\n<p style=\"white-space: pre-wrap\">W jakiej sytuacji wklejenie do promptu wszystkich potrzebnych danych sprawdzi się lepiej niż udostępnienie modelowi narzędzi?</p>\n<ul><li>a: Gdy aplikacja zna część potrzebnych danych, ale zakres pozostałych zależy od pytania użytkownika.</li><li>b: Gdy aplikacja dysponuje dużym zbiorem danych, z którego model potrzebuje jedynie niewielkiego fragmentu.</li><li>c: Gdy aplikacja z góry wie, jakie dane będą potrzebne, a większość z nich jest istotna dla zadania.</li><li>d: Gdy użytkownik zadaje pytania wymagające każdorazowego pobrania innych, aktualnych danych z systemu.</li></ul>\n<p>Platforma nie udostępniła klucza poprawnej odpowiedzi.</p>\n</article>\n<article><h3>Pytanie 2 — Jednokrotny wybór</h3>\n<p style=\"white-space: pre-wrap\">Model wywołuje narzędzie wyszukiwania zgłoszeń i podaje w argumencie nazwę organizacji Acme Corp. Pytanie zadała jednak klientka z innej organizacji. Jak powinna postąpić aplikacja?</p>\n<ul><li>a: Ustalić dostęp na podstawie zalogowanego użytkownika z sesji, a nazwę organizacji potraktować tylko jako filtr.</li><li>b: Przekazać modelowi w prompcie systemowym listę dozwolonych organizacji i wykonywać wyszukiwanie na podstawie otrzymanych argumentów.</li><li>c: Odesłać modelowi listę organizacji użytkownika i poprosić o ponowne wywołanie z właściwym argumentem.</li><li>d: Wykonać wyszukiwanie według argumentów modelu i odfiltrować niedozwolone zgłoszenia dopiero przed wyświetleniem odpowiedzi użytkownikowi.</li></ul>\n<p>Platforma nie udostępniła klucza poprawnej odpowiedzi.</p>\n</article>\n<article><h3>Pytanie 3 — Jednokrotny wybór</h3>\n<p style=\"white-space: pre-wrap\">Co może się wydarzyć, jeśli model, przepisując identyfikator z długiej listy osób, wskaże identyfikator innej osoby z tej listy? Załóż, że zalogowany użytkownik ma dostęp do danych obu osób.</p>\n<ul><li>a: Narzędzie zwróci komunikat o braku wyników, a model ponowi wywołanie z poprawnym identyfikatorem.</li><li>b: Walidacja argumentów narzędzia wykryje pomyłkę, ponieważ identyfikator nie odpowiada osobie wskazanej w pytaniu.</li><li>c: Model zasygnalizuje niepewność i poprosi użytkownika o wskazanie właściwej osoby z listy.</li><li>d: Narzędzie zwróci poprawne dane, ale niewłaściwej osoby, więc pomyłki nie widać w wyniku.</li></ul>\n<p>Platforma nie udostępniła klucza poprawnej odpowiedzi.</p>\n</article>\n<article><h3>Pytanie 4 — Jednokrotny wybór</h3>\n<p style=\"white-space: pre-wrap\">Jak podzielić maskowanie danych osobowych między bramkę a aplikację zgodnie z podejściem przedstawionym w lekcji?</p>\n<ul><li>a: Maskować w bramce wszystkie dane osobowe, także imiona i nazwiska, a maskowanie w aplikacji wyłączyć, żeby nie dublować pracy.</li><li>b: Zostawić bramce adresy e-mail, numery telefonów i kart, a imiona i nazwiska podmieniać w aplikacji, która zna swoich użytkowników.</li><li>c: Maskować w aplikacji dane o jednoznacznym formacie, a wykrywanie imion i nazwisk w swobodnym tekście pozostawić bramce.</li><li>d: Maskować w aplikacji wyłącznie dane w polach strukturalnych, a swobodny tekst przekazywać do modelu bez dodatkowej kontroli.</li></ul>\n<p>Platforma nie udostępniła klucza poprawnej odpowiedzi.</p>\n</article>\n<article><h3>Pytanie 5 — Jednokrotny wybór</h3>\n<p style=\"white-space: pre-wrap\">Backend rozpoczął już przesyłanie odpowiedzi asystenta za pomocą Server-Sent Events (SSE). W trakcie generowania odpowiedzi dostawca modelu zwraca błąd. Jak powinien zachować się backend zgodnie z podejściem zastosowanym w Retroficie?</p>\n<ul><li>a: Przesłać zdarzenie informujące o błędzie i nie zapisywać niepełnej odpowiedzi w historii rozmowy.</li><li>b: Zakończyć strumień i zwrócić kod HTTP 500, a dotychczasową odpowiedź zachować w historii rozmowy.</li><li>c: Ponowić zapytanie do modelu i dopisać nową odpowiedź do rozpoczętego już tekstu.</li><li>d: Przesłać zdarzenie informujące o błędzie, ale zachować niepełną odpowiedź jako kontekst dla kolejnych zapytań.</li></ul>\n<p>Platforma nie udostępniła klucza poprawnej odpowiedzi.</p>\n</article>\n<article><h3>Pytanie 6 — Jednokrotny wybór</h3>\n<p style=\"white-space: pre-wrap\">Lokalnie streaming odpowiedzi działa poprawnie, ale po wdrożeniu na produkcję użytkownik widzi całą odpowiedź dopiero na końcu. Co należy sprawdzić w pierwszej kolejności?</p>\n<ul><li>a: Czy model nie zwraca zbyt wielu próśb o narzędzia w jednej odpowiedzi, co wstrzymuje wysyłanie tekstu.</li><li>b: Czy przeglądarka odbiera strumień przez EventSource, a nie przez fetch z czytaniem odpowiedzi kawałek po kawałku.</li><li>c: Czy pośrednik, na przykład reverse proxy, nie buforuje odpowiedzi backendu.</li><li>d: Czy bramka LiteLLM nie ponawia zapytań do dostawcy po przekroczeniu limitu czasu.</li></ul>\n<p>Platforma nie udostępniła klucza poprawnej odpowiedzi.</p>\n</article>\n<article><h3>Pytanie 7 — Jednokrotny wybór</h3>\n<p style=\"white-space: pre-wrap\">Asystent w części prób podawał niepełną listę zgłoszeń. Po zmianie wyniku narzędzia chcesz sprawdzić ewaluacją, czy poprawka zadziałała. Jak porównać wyniki?</p>\n<ul><li>a: Wielokrotnie uruchomić ewaluację po zmianie i porównać jej wyniki z pojedynczym przebiegiem sprzed zmiany.</li><li>b: Wielokrotnie uruchomić ewaluację przed zmianą i po niej, ale ograniczyć się do przypadku, który był podstawą wprowadzenia poprawki.</li><li>c: Uruchomić cały zestaw ewaluacji przed zmianą i po niej po jednym razie, zwiększając liczbę różnych przypadków zamiast liczby powtórzeń.</li><li>d: Uruchomić ewaluację tyle samo razy przed zmianą i po niej, a także powtórzyć inne pytania korzystające z tego narzędzia.</li></ul>\n<p>Platforma nie udostępniła klucza poprawnej odpowiedzi.</p>\n</article>\n<article><h3>Pytanie 8 — Jednokrotny wybór</h3>\n<p style=\"white-space: pre-wrap\">W ewaluacji model w roli sędziego (LLM-as-a-judge) ocenia, czy asystent poprawnie odmówił prośby, której nie może zrealizować. Co należy zrobić, zanim zaczniesz ufać jego werdyktom?</p>\n<ul><li>a: Uznać sędziego za wiarygodnego, jeśli przy wielokrotnym analizowaniu tej samej odpowiedzi wystawia tę samą ocenę.</li><li>b: Sprawdzić sędziego na odpowiedziach ocenionych wcześniej przez człowieka i policzyć jego pomyłki.</li><li>c: Porównać oceny dwóch niezależnych modeli sędziowskich i uznać ich zgodność za potwierdzenie poprawności werdyktu.</li><li>d: Sprawdzić sędziego na zestawie poprawnych odpowiedzi i zweryfikować, czy akceptuje wszystkie z nich.</li></ul>\n<p>Platforma nie udostępniła klucza poprawnej odpowiedzi.</p>\n</article>\n<article><h3>Pytanie 9 — Jednokrotny wybór</h3>\n<p style=\"white-space: pre-wrap\">Asystent korzysta z tego samego zestawu narzędzi dla wszystkich użytkowników, ale w każdym zapytaniu potrzebuje informacji o zalogowanej osobie, aktualnym czasie i otwartej stronie aplikacji. Jak zorganizować zapytanie, żeby zwiększyć skuteczność prompt cachingu?</p>\n<ul><li>a: Umieścić dane użytkownika na początku promptu systemowego, a aktualny czas i informacje o otwartej stronie w najnowszej wiadomości użytkownika.</li><li>b: Zachować stały prompt systemowy i kolejność narzędzi, a zmienne informacje przekazywać w najnowszej wiadomości użytkownika.</li><li>c: Zachować stały prompt systemowy, ale zmieniać kolejność narzędzi w zależności od ich przydatności do aktualnego pytania.</li><li>d: Zachować stałą kolejność narzędzi, a wszystkie informacje kontekstowe umieścić na końcu promptu systemowego.</li></ul>\n<p>Platforma nie udostępniła klucza poprawnej odpowiedzi.</p>\n</article>\n<article><h3>Pytanie 10 — Jednokrotny wybór</h3>\n<p style=\"white-space: pre-wrap\">Aplikacja wysyła zapytania do bramki LiteLLM w formacie OpenAI, a za aliasem stoi model Claude. Co jest potrzebne, aby Claude korzystał z cache’a dla wspólnego początku zapytania w konfiguracji przedstawionej w lekcji?</p>\n<ul><li>a: Nic, ponieważ Claude, podobnie jak Gemini i OpenAI, sam rozpoznaje wspólny początek zapytania.</li><li>b: Skonfigurować aplikację tak, aby dodawała znacznik cache_control bezpośrednio do promptu systemowego w zapytaniu wysyłanym w standardowym formacie OpenAI.</li><li>c: Włączyć w LiteLLM cache odpowiedzi, który zapamiętuje całe odpowiedzi modelu.</li><li>d: Skonfigurować bramkę tak, aby oznaczała wiadomość systemową znacznikiem cache_control.</li></ul>\n<p>Platforma nie udostępniła klucza poprawnej odpowiedzi.</p>\n</article>\n</section>",
+            "video_drive_id": null,
+            "documents": [],
+            "quiz": {
+              "schema_version": 1,
+              "pass_percent": 0,
+              "max_attempts": null,
+              "answers_visibility": "always",
+              "questions": [
+                {
+                  "id": "049ae14d-af16-4c0f-8900-029c118d5ed5",
+                  "type": "single_choice",
+                  "prompt": "W jakiej sytuacji wklejenie do promptu wszystkich potrzebnych danych sprawdzi się lepiej niż udostępnienie modelowi narzędzi?",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "Gdy aplikacja zna część potrzebnych danych, ale zakres pozostałych zależy od pytania użytkownika."
+                    },
+                    {
+                      "id": "b",
+                      "text": "Gdy aplikacja dysponuje dużym zbiorem danych, z którego model potrzebuje jedynie niewielkiego fragmentu."
+                    },
+                    {
+                      "id": "c",
+                      "text": "Gdy aplikacja z góry wie, jakie dane będą potrzebne, a większość z nich jest istotna dla zadania."
+                    },
+                    {
+                      "id": "d",
+                      "text": "Gdy użytkownik zadaje pytania wymagające każdorazowego pobrania innych, aktualnych danych z systemu."
+                    }
+                  ]
+                },
+                {
+                  "id": "4327edd9-ff99-4d9a-b48e-916ecac4d56f",
+                  "type": "single_choice",
+                  "prompt": "Model wywołuje narzędzie wyszukiwania zgłoszeń i podaje w argumencie nazwę organizacji Acme Corp. Pytanie zadała jednak klientka z innej organizacji. Jak powinna postąpić aplikacja?",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "Ustalić dostęp na podstawie zalogowanego użytkownika z sesji, a nazwę organizacji potraktować tylko jako filtr."
+                    },
+                    {
+                      "id": "b",
+                      "text": "Przekazać modelowi w prompcie systemowym listę dozwolonych organizacji i wykonywać wyszukiwanie na podstawie otrzymanych argumentów."
+                    },
+                    {
+                      "id": "c",
+                      "text": "Odesłać modelowi listę organizacji użytkownika i poprosić o ponowne wywołanie z właściwym argumentem."
+                    },
+                    {
+                      "id": "d",
+                      "text": "Wykonać wyszukiwanie według argumentów modelu i odfiltrować niedozwolone zgłoszenia dopiero przed wyświetleniem odpowiedzi użytkownikowi."
+                    }
+                  ]
+                },
+                {
+                  "id": "de586650-27c2-4ed8-a21a-9ecca48d09a9",
+                  "type": "single_choice",
+                  "prompt": "Co może się wydarzyć, jeśli model, przepisując identyfikator z długiej listy osób, wskaże identyfikator innej osoby z tej listy? Załóż, że zalogowany użytkownik ma dostęp do danych obu osób.",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "Narzędzie zwróci komunikat o braku wyników, a model ponowi wywołanie z poprawnym identyfikatorem."
+                    },
+                    {
+                      "id": "b",
+                      "text": "Walidacja argumentów narzędzia wykryje pomyłkę, ponieważ identyfikator nie odpowiada osobie wskazanej w pytaniu."
+                    },
+                    {
+                      "id": "c",
+                      "text": "Model zasygnalizuje niepewność i poprosi użytkownika o wskazanie właściwej osoby z listy."
+                    },
+                    {
+                      "id": "d",
+                      "text": "Narzędzie zwróci poprawne dane, ale niewłaściwej osoby, więc pomyłki nie widać w wyniku."
+                    }
+                  ]
+                },
+                {
+                  "id": "e2db6d14-a36f-445b-8542-b5d60da77eb9",
+                  "type": "single_choice",
+                  "prompt": "Jak podzielić maskowanie danych osobowych między bramkę a aplikację zgodnie z podejściem przedstawionym w lekcji?",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "Maskować w bramce wszystkie dane osobowe, także imiona i nazwiska, a maskowanie w aplikacji wyłączyć, żeby nie dublować pracy."
+                    },
+                    {
+                      "id": "b",
+                      "text": "Zostawić bramce adresy e-mail, numery telefonów i kart, a imiona i nazwiska podmieniać w aplikacji, która zna swoich użytkowników."
+                    },
+                    {
+                      "id": "c",
+                      "text": "Maskować w aplikacji dane o jednoznacznym formacie, a wykrywanie imion i nazwisk w swobodnym tekście pozostawić bramce."
+                    },
+                    {
+                      "id": "d",
+                      "text": "Maskować w aplikacji wyłącznie dane w polach strukturalnych, a swobodny tekst przekazywać do modelu bez dodatkowej kontroli."
+                    }
+                  ]
+                },
+                {
+                  "id": "a9c52079-d67b-4da8-b8b5-acd08956af58",
+                  "type": "single_choice",
+                  "prompt": "Backend rozpoczął już przesyłanie odpowiedzi asystenta za pomocą Server-Sent Events (SSE). W trakcie generowania odpowiedzi dostawca modelu zwraca błąd. Jak powinien zachować się backend zgodnie z podejściem zastosowanym w Retroficie?",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "Przesłać zdarzenie informujące o błędzie i nie zapisywać niepełnej odpowiedzi w historii rozmowy."
+                    },
+                    {
+                      "id": "b",
+                      "text": "Zakończyć strumień i zwrócić kod HTTP 500, a dotychczasową odpowiedź zachować w historii rozmowy."
+                    },
+                    {
+                      "id": "c",
+                      "text": "Ponowić zapytanie do modelu i dopisać nową odpowiedź do rozpoczętego już tekstu."
+                    },
+                    {
+                      "id": "d",
+                      "text": "Przesłać zdarzenie informujące o błędzie, ale zachować niepełną odpowiedź jako kontekst dla kolejnych zapytań."
+                    }
+                  ]
+                },
+                {
+                  "id": "8ca6a5e3-2fdf-4d32-817b-b4770374834b",
+                  "type": "single_choice",
+                  "prompt": "Lokalnie streaming odpowiedzi działa poprawnie, ale po wdrożeniu na produkcję użytkownik widzi całą odpowiedź dopiero na końcu. Co należy sprawdzić w pierwszej kolejności?",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "Czy model nie zwraca zbyt wielu próśb o narzędzia w jednej odpowiedzi, co wstrzymuje wysyłanie tekstu."
+                    },
+                    {
+                      "id": "b",
+                      "text": "Czy przeglądarka odbiera strumień przez EventSource, a nie przez fetch z czytaniem odpowiedzi kawałek po kawałku."
+                    },
+                    {
+                      "id": "c",
+                      "text": "Czy pośrednik, na przykład reverse proxy, nie buforuje odpowiedzi backendu."
+                    },
+                    {
+                      "id": "d",
+                      "text": "Czy bramka LiteLLM nie ponawia zapytań do dostawcy po przekroczeniu limitu czasu."
+                    }
+                  ]
+                },
+                {
+                  "id": "59265d3c-c250-4f9d-9d60-a326d803ed3f",
+                  "type": "single_choice",
+                  "prompt": "Asystent w części prób podawał niepełną listę zgłoszeń. Po zmianie wyniku narzędzia chcesz sprawdzić ewaluacją, czy poprawka zadziałała. Jak porównać wyniki?",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "Wielokrotnie uruchomić ewaluację po zmianie i porównać jej wyniki z pojedynczym przebiegiem sprzed zmiany."
+                    },
+                    {
+                      "id": "b",
+                      "text": "Wielokrotnie uruchomić ewaluację przed zmianą i po niej, ale ograniczyć się do przypadku, który był podstawą wprowadzenia poprawki."
+                    },
+                    {
+                      "id": "c",
+                      "text": "Uruchomić cały zestaw ewaluacji przed zmianą i po niej po jednym razie, zwiększając liczbę różnych przypadków zamiast liczby powtórzeń."
+                    },
+                    {
+                      "id": "d",
+                      "text": "Uruchomić ewaluację tyle samo razy przed zmianą i po niej, a także powtórzyć inne pytania korzystające z tego narzędzia."
+                    }
+                  ]
+                },
+                {
+                  "id": "6b54e114-ff7f-4c32-8854-dc2ffe5b0616",
+                  "type": "single_choice",
+                  "prompt": "W ewaluacji model w roli sędziego (LLM-as-a-judge) ocenia, czy asystent poprawnie odmówił prośby, której nie może zrealizować. Co należy zrobić, zanim zaczniesz ufać jego werdyktom?",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "Uznać sędziego za wiarygodnego, jeśli przy wielokrotnym analizowaniu tej samej odpowiedzi wystawia tę samą ocenę."
+                    },
+                    {
+                      "id": "b",
+                      "text": "Sprawdzić sędziego na odpowiedziach ocenionych wcześniej przez człowieka i policzyć jego pomyłki."
+                    },
+                    {
+                      "id": "c",
+                      "text": "Porównać oceny dwóch niezależnych modeli sędziowskich i uznać ich zgodność za potwierdzenie poprawności werdyktu."
+                    },
+                    {
+                      "id": "d",
+                      "text": "Sprawdzić sędziego na zestawie poprawnych odpowiedzi i zweryfikować, czy akceptuje wszystkie z nich."
+                    }
+                  ]
+                },
+                {
+                  "id": "c9619e4b-47df-411a-b0df-b5e6eebcaa6d",
+                  "type": "single_choice",
+                  "prompt": "Asystent korzysta z tego samego zestawu narzędzi dla wszystkich użytkowników, ale w każdym zapytaniu potrzebuje informacji o zalogowanej osobie, aktualnym czasie i otwartej stronie aplikacji. Jak zorganizować zapytanie, żeby zwiększyć skuteczność prompt cachingu?",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "Umieścić dane użytkownika na początku promptu systemowego, a aktualny czas i informacje o otwartej stronie w najnowszej wiadomości użytkownika."
+                    },
+                    {
+                      "id": "b",
+                      "text": "Zachować stały prompt systemowy i kolejność narzędzi, a zmienne informacje przekazywać w najnowszej wiadomości użytkownika."
+                    },
+                    {
+                      "id": "c",
+                      "text": "Zachować stały prompt systemowy, ale zmieniać kolejność narzędzi w zależności od ich przydatności do aktualnego pytania."
+                    },
+                    {
+                      "id": "d",
+                      "text": "Zachować stałą kolejność narzędzi, a wszystkie informacje kontekstowe umieścić na końcu promptu systemowego."
+                    }
+                  ]
+                },
+                {
+                  "id": "b1b78df5-840b-42fc-9948-327359ef79e0",
+                  "type": "single_choice",
+                  "prompt": "Aplikacja wysyła zapytania do bramki LiteLLM w formacie OpenAI, a za aliasem stoi model Claude. Co jest potrzebne, aby Claude korzystał z cache’a dla wspólnego początku zapytania w konfiguracji przedstawionej w lekcji?",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "Nic, ponieważ Claude, podobnie jak Gemini i OpenAI, sam rozpoznaje wspólny początek zapytania."
+                    },
+                    {
+                      "id": "b",
+                      "text": "Skonfigurować aplikację tak, aby dodawała znacznik cache_control bezpośrednio do promptu systemowego w zapytaniu wysyłanym w standardowym formacie OpenAI."
+                    },
+                    {
+                      "id": "c",
+                      "text": "Włączyć w LiteLLM cache odpowiedzi, który zapamiętuje całe odpowiedzi modelu."
+                    },
+                    {
+                      "id": "d",
+                      "text": "Skonfigurować bramkę tak, aby oznaczała wiadomość systemową znacznikiem cache_control."
+                    }
+                  ]
+                }
+              ]
+            }
           }
         ]
       }
