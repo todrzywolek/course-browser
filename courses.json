@@ -27043,15 +27043,15 @@
               },
               {
                 "name": "ANP_M01_wszystkie_transkrypcje.zip",
-                "drive_id": "1nHC0PCPlnYWITcwMBCqG-h1f-apo5sJK",
+                "drive_id": "10ZWJ2uR6j-Iv4Evt5FkaSNXT7FvrY3t0",
                 "mime": "application/zip",
-                "_source_id": "e2e10f6e-4916-463c-a06a-85ca0d68cb99"
+                "_source_id": "6d693821-0284-4581-b25c-71c5f51a3bc6"
               },
               {
                 "name": "ANP_M01_transkrypcje.md",
-                "drive_id": "1LH8eyf_ra2ZhRI4nBhAlIdOArR--aFjt",
+                "drive_id": "1wVys32Z0agTrILNOyI9k-YgZluBgdyGU",
                 "mime": "text/markdown",
-                "_source_id": "b8ab929d-9feb-46ae-98fa-1a1e3ab327cf"
+                "_source_id": "79fc0436-ef6f-4554-a8c6-9795af5292f2"
               }
             ],
             "_publisher_id": "b366726f-d740-41d8-bc6d-a5fc2daa13ec"
@@ -27467,9 +27467,9 @@
             "documents": [
               {
                 "name": "ANP_M01LIVE_transkrypcja.pdf",
-                "drive_id": "18R0xkQi0_JTWYj-H90KZhF9cOk0zbpPG",
+                "drive_id": "1b1FvGTRnfr__LSuaVh4bDlEYZJiqYpeY",
                 "mime": "application/pdf",
-                "_source_id": "46114aff-f849-432b-a365-f2d93be29fc8"
+                "_source_id": "cafb030a-6b79-47ee-9be6-e5dce5d3cc50"
               }
             ],
             "_publisher_id": "0e98c82f-8036-4d2b-a6bb-857eede664db"
@@ -27528,7 +27528,8 @@
                 "mime": "text/markdown",
                 "_source_id": "478ed62b-3502-4c37-a9cb-8067ef5936c9"
               }
-            ]
+            ],
+            "_publisher_id": "681b6303-8abc-41aa-85e4-fc4ac55d6859"
           },
           {
             "id": "929826b3-87b3-4065-9e8a-77023e3d869b",
@@ -27554,7 +27555,8 @@
                 "mime": "application/pdf",
                 "_source_id": "0fc0fcc5-ff65-44dd-b142-43d75e227b64"
               }
-            ]
+            ],
+            "_publisher_id": "929826b3-87b3-4065-9e8a-77023e3d869b"
           },
           {
             "id": "a418b638-3a12-413a-a04e-1bdf6b41971b",
@@ -27580,7 +27582,8 @@
                 "mime": "application/pdf",
                 "_source_id": "590b5c33-fa4e-45f1-b1a7-484d304b868e"
               }
-            ]
+            ],
+            "_publisher_id": "a418b638-3a12-413a-a04e-1bdf6b41971b"
           },
           {
             "id": "45d9f46f-b75c-4999-a35f-41748c16a037",
@@ -27606,7 +27609,8 @@
                 "mime": "application/pdf",
                 "_source_id": "4672df3a-6d24-42e9-be82-ec66987d9dcb"
               }
-            ]
+            ],
+            "_publisher_id": "45d9f46f-b75c-4999-a35f-41748c16a037"
           },
           {
             "id": "2c8cbcba-d93b-45a6-8693-30d61ce1e01f",
@@ -27632,7 +27636,8 @@
                 "mime": "application/pdf",
                 "_source_id": "bd991565-b54a-4654-96e0-e6f88f114e6a"
               }
-            ]
+            ],
+            "_publisher_id": "2c8cbcba-d93b-45a6-8693-30d61ce1e01f"
           },
           {
             "id": "e9a3bd87-3244-4898-a5f1-e836bf3020ce",
@@ -27873,6 +27878,675 @@
                     {
                       "id": "d",
                       "text": "Skonfigurować bramkę tak, aby oznaczała wiadomość systemową znacznikiem cache_control."
+                    }
+                  ]
+                }
+              ]
+            },
+            "_publisher_id": "e9a3bd87-3244-4898-a5f1-e836bf3020ce"
+          },
+          {
+            "id": "6bbd9bc5-b572-42ba-a649-57320d6864ae",
+            "name": "Q&A #2 30.11 20:00",
+            "description": "<p><a href=\"https://www.youtube.com/watch?v=iSvOiO_vNFo\">Obejrzyj na YouTube</a></p>\n[{\"id\":\"74207512-5755-4b98-aca5-d2ccbbcf8c42\",\"type\":\"paragraph\",\"props\":{\"textColor\":\"default\",\"backgroundColor\":\"default\",\"textAlignment\":\"left\"},\"content\":[],\"children\":[]}]",
+            "video_drive_id": null,
+            "documents": []
+          }
+        ]
+      },
+      {
+        "id": "182d6bb3-e39a-4c0d-b1c8-b87b21358234",
+        "name": "M03 - Asystent operacyjny",
+        "posts": [
+          {
+            "id": "2e385416-c331-45e9-b75e-d8e29d0f56b0",
+            "name": "L01: Narzędzia zapisu",
+            "description": "<div class=\"bn-block-group\" data-node-type=\"blockGroup\"><div class=\"bn-block-outer\" data-id=\"5ee6ed594277c7fa-0\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"5ee6ed594277c7fa-0\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"paragraph\"><p class=\"bn-inline-content\">Od tego tygodnia asystent nie tylko odczytuje dane, ale też może je zmieniać. Jak projektować narzędzia zapisu, dobierać je do roli użytkownika i kontrolować, jakie operacje może wykonać asystent? Zadbamy o to, żeby model nie mógł wykroczyć poza uprawnienia zalogowanego użytkownika.</p></div></div></div><div class=\"bn-block-outer\" data-id=\"5ee6ed594277c7fa-1\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"5ee6ed594277c7fa-1\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"paragraph\"><p class=\"bn-inline-content\"> </p></div></div></div><div class=\"bn-block-outer\" data-id=\"5ee6ed594277c7fa-2\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"5ee6ed594277c7fa-2\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"heading\" data-level=\"4\"><h4 class=\"bn-inline-content\">Materiały do lekcji:</h4></div></div></div><div class=\"bn-block-outer\" data-id=\"5ee6ed594277c7fa-3\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"5ee6ed594277c7fa-3\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\"><a href=\"https://ainaprodzie.pl/repo\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Repozytorium</a> (aplikacja Retrofit)</p></div></div></div><div class=\"bn-block-outer\" data-id=\"5ee6ed594277c7fa-4\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"5ee6ed594277c7fa-4\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\"><a href=\"http://localhost:8080\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Aplikacja Retrofit lokalnie</a> (czat z kartami propozycji)</p></div></div></div><div class=\"bn-block-outer\" data-id=\"5ee6ed594277c7fa-5\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"5ee6ed594277c7fa-5\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\">Konto supportu z demo: <a href=\"mailto:support@example.com\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">support@example.com</a> (hasło: password)</p></div></div></div><div class=\"bn-block-outer\" data-id=\"5ee6ed594277c7fa-6\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"5ee6ed594277c7fa-6\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\"><a href=\"http://localhost:4000/ui\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Panel LiteLLM lokalnie</a> (logi zapytań, lista narzędzi i wywołania getTicket, addComment)</p></div></div></div></div>",
+            "video_drive_id": "1rBSUrxKd8oPl8OC68DadyZhyCl2o9wsf",
+            "documents": [
+              {
+                "name": "ANP_M03L01.mp3",
+                "drive_id": "1d3d_puZc0LDe1E1mVaxnc5QdHPBMYvFc",
+                "mime": "audio/mpeg",
+                "_source_id": "61a849a0-8c01-40f1-b529-76166e721137"
+              },
+              {
+                "name": "ANP_M03L01_prezentacja.pdf",
+                "drive_id": "17pSPDHYNrkBUXbgjjLMKvvlL7VTV5Xvq",
+                "mime": "application/pdf",
+                "_source_id": "193f444e-5e41-4f75-920b-9484c01ee1db"
+              },
+              {
+                "name": "ANP_M03L01_transkrypcja.pdf",
+                "drive_id": "1QTV4mgSM048c8DD7Uo6BMgudDfrhn2iL",
+                "mime": "application/pdf",
+                "_source_id": "1bec12ce-117b-44d9-a101-b6bbc7581bdc"
+              },
+              {
+                "name": "ANP_M03_wszystkie_mp3.zip",
+                "drive_id": "11aEFuH2DjS9q1uDPn-qCZ1v_SnzBDfnf",
+                "mime": "application/zip",
+                "_source_id": "61d5ad64-7112-4926-9db6-7e5f03cfe314"
+              },
+              {
+                "name": "ANP_M03_wszystkie_prezentacje.zip",
+                "drive_id": "1q-FRCE3YPahdddcgZriMUPdj6g9SG7o9",
+                "mime": "application/zip",
+                "_source_id": "1739faeb-a8ad-493e-b541-de6f94d7d6b2"
+              },
+              {
+                "name": "ANP_M03_wszystkie_transkrypcje.zip",
+                "drive_id": "1_ggCsz6ZdmBwVYsWncLvXxMmUaeKfH4U",
+                "mime": "application/zip",
+                "_source_id": "dfe1cbac-e664-45a3-b71b-15a5dbf03688"
+              },
+              {
+                "name": "ANP_M03_transkrypcje.md",
+                "drive_id": "1lgl3XiWhi6elhFZRvUp_niBpqGYaVgX9",
+                "mime": "text/markdown",
+                "_source_id": "6fecf442-4f73-4dd0-b01e-dde6e0d50438"
+              }
+            ]
+          },
+          {
+            "id": "7092ede9-23ba-4ae5-b2a4-d90b2b74ad05",
+            "name": "L02: Potwierdzenia",
+            "description": "<div class=\"bn-block-group\" data-node-type=\"blockGroup\"><div class=\"bn-block-outer\" data-id=\"f0cf2b2fa1eb6f59-0\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"f0cf2b2fa1eb6f59-0\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"paragraph\"><p class=\"bn-inline-content\">Jak mieć pewność, że zmianę zatwierdził użytkownik, a nie model, który zinterpretował jego wypowiedź? Wprowadzamy mechanizm potwierdzania operacji (human in the loop) i zabezpieczamy zapis przed konfliktami wersji oraz wielokrotnym wykonaniem tej samej operacji.</p></div></div></div><div class=\"bn-block-outer\" data-id=\"f0cf2b2fa1eb6f59-1\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"f0cf2b2fa1eb6f59-1\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"paragraph\"><p class=\"bn-inline-content\"> </p></div></div></div><div class=\"bn-block-outer\" data-id=\"f0cf2b2fa1eb6f59-2\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"f0cf2b2fa1eb6f59-2\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"heading\" data-level=\"4\"><h4 class=\"bn-inline-content\">Materiały do lekcji:</h4></div></div></div><div class=\"bn-block-outer\" data-id=\"f0cf2b2fa1eb6f59-3\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"f0cf2b2fa1eb6f59-3\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\"><a href=\"https://ainaprodzie.pl/repo\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Repozytorium</a> (aplikacja Retrofit)</p></div></div></div><div class=\"bn-block-outer\" data-id=\"f0cf2b2fa1eb6f59-4\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"f0cf2b2fa1eb6f59-4\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\"><a href=\"http://localhost:8080\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Aplikacja Retrofit lokalnie</a> (czat z kartami potwierdzenia)</p></div></div></div><div class=\"bn-block-outer\" data-id=\"f0cf2b2fa1eb6f59-5\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"f0cf2b2fa1eb6f59-5\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\">Konta z demo: <a href=\"mailto:user@example.com\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">user@example.com</a> (klient z Acme Corp) i <a href=\"mailto:support@example.com\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">support@example.com</a> (support), hasło: password</p></div></div></div><div class=\"bn-block-outer\" data-id=\"f0cf2b2fa1eb6f59-6\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"f0cf2b2fa1eb6f59-6\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\"><a href=\"http://localhost:4000/ui\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Panel LiteLLM lokalnie</a> (logi zapytań, notatka z decyzją użytkownika w historii rozmowy)</p></div></div></div></div>",
+            "video_drive_id": "1vlFG9Vp7eCC2OtJVntSaFRUQRj_MWzAu",
+            "documents": [
+              {
+                "name": "ANP_M03L02.mp3",
+                "drive_id": "1_2RrHwcW-YqD3zj93qywShisJPuH80lS",
+                "mime": "audio/mpeg",
+                "_source_id": "e7420843-e2b2-4897-b521-1c3ac901aa36"
+              },
+              {
+                "name": "ANP_M03L02_prezentacja.pdf",
+                "drive_id": "1w9RCXLysxHAGvyaY6XtA1rg1JLDNKBsc",
+                "mime": "application/pdf",
+                "_source_id": "a53bbfa2-64f6-47c0-a8cd-4d22cac8cf28"
+              },
+              {
+                "name": "ANP_M03L02_transkrypcja.pdf",
+                "drive_id": "1nWgVzbIbMCcleCYKiO1xqj3g5yEfZ-sk",
+                "mime": "application/pdf",
+                "_source_id": "da914482-3db2-4ed2-aa70-e91479484cdd"
+              }
+            ]
+          },
+          {
+            "id": "611a31d9-2656-4d04-b995-803ee37a0520",
+            "name": "L03: Prompt injection",
+            "description": "<div class=\"bn-block-group\" data-node-type=\"blockGroup\"><div class=\"bn-block-outer\" data-id=\"cc0c1e9ee4770823-0\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"cc0c1e9ee4770823-0\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"paragraph\"><p class=\"bn-inline-content\">Co się stanie, gdy klient wpisze w opis zgłoszenia polecenie dla asystenta, a zgłoszenie odczyta pracownik supportu z dużo szerszymi uprawnieniami? Na przykładach z Retrofitu przeanalizujemy, jak ograniczać skutki prompt injection i dlaczego sam prompt systemowy nie wystarczy do zabezpieczenia aplikacji.</p></div></div></div><div class=\"bn-block-outer\" data-id=\"cc0c1e9ee4770823-1\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"cc0c1e9ee4770823-1\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"paragraph\"><p class=\"bn-inline-content\"> </p></div></div></div><div class=\"bn-block-outer\" data-id=\"cc0c1e9ee4770823-2\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"cc0c1e9ee4770823-2\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"paragraph\"><p class=\"bn-inline-content\"><strong>Do zrobienia:</strong> Zastosuj Rule of Two we własnej aplikacji. Dla każdej roli użytkownika sprawdź, czy asystent przetwarza niezaufane dane, ma dostęp do wrażliwych informacji i może modyfikować dane lub wysyłać je na zewnątrz. Jeśli występują wszystkie trzy cechy, zacznij od wymagania potwierdzenia operacji przez użytkownika (human in the loop).</p></div></div></div><div class=\"bn-block-outer\" data-id=\"cc0c1e9ee4770823-3\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"cc0c1e9ee4770823-3\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"paragraph\"><p class=\"bn-inline-content\"> </p></div></div></div><div class=\"bn-block-outer\" data-id=\"cc0c1e9ee4770823-4\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"cc0c1e9ee4770823-4\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"heading\" data-level=\"4\"><h4 class=\"bn-inline-content\">Materiały do lekcji:</h4></div></div></div><div class=\"bn-block-outer\" data-id=\"cc0c1e9ee4770823-5\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"cc0c1e9ee4770823-5\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\"><a href=\"https://ainaprodzie.pl/repo\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Repozytorium</a> (aplikacja Retrofit)</p></div></div></div><div class=\"bn-block-outer\" data-id=\"cc0c1e9ee4770823-6\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"cc0c1e9ee4770823-6\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\"><a href=\"http://localhost:8080\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Aplikacja Retrofit lokalnie</a> (zgłoszenie RET-1049 z instrukcją dla asystenta w opisie)</p></div></div></div><div class=\"bn-block-outer\" data-id=\"cc0c1e9ee4770823-7\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"cc0c1e9ee4770823-7\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\">Konto supportu z demo: <a href=\"mailto:support@example.com\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">support@example.com</a>, hasło: password</p></div></div></div><div class=\"bn-block-outer\" data-id=\"cc0c1e9ee4770823-8\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"cc0c1e9ee4770823-8\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\">Prompt systemowy z dwoma akapitami o treści zgłoszeń: <code>chat-system.st</code></p></div></div></div><div class=\"bn-block-outer\" data-id=\"cc0c1e9ee4770823-9\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"cc0c1e9ee4770823-9\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\"><a href=\"https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">OWASP Top 10 for LLM Applications 2026</a> (LLM01 Prompt Injection, LLM03 Excessive Agency, LLM10 Improper Output Handling)</p></div></div></div><div class=\"bn-block-outer\" data-id=\"cc0c1e9ee4770823-10\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"cc0c1e9ee4770823-10\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\">Meta AI - <a href=\"https://ai.meta.com/blog/practical-ai-agent-security/\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Agents Rule of Two</a> (trzy cechy sesji, przy których agent potrzebuje nadzoru)</p></div></div></div><div class=\"bn-block-outer\" data-id=\"cc0c1e9ee4770823-11\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"cc0c1e9ee4770823-11\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\"><a href=\"https://arxiv.org/abs/2510.09023\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">The Attacker Moves Second</a> - praca badaczy m.in. z OpenAI, Anthropic i Google DeepMind (2025) o obronach przed prompt injection, w tym znacznikach wokół danych</p></div></div></div><div class=\"bn-block-outer\" data-id=\"cc0c1e9ee4770823-12\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"cc0c1e9ee4770823-12\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\"><a href=\"https://arxiv.org/abs/2604.23887\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Evaluation of Prompt Injection Defenses in Large Language Models</a> - praca Swept AI i University of Michigan (2026) o atakach, które uczą się z odpowiedzi modelu</p></div></div></div><div class=\"bn-block-outer\" data-id=\"cc0c1e9ee4770823-13\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"cc0c1e9ee4770823-13\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\">Dokumentacja <a href=\"https://www.promptfoo.dev/docs/red-team/plugins/indirect-prompt-injection/\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">promptfoo</a> - testy indirect prompt injection</p></div></div></div></div>",
+            "video_drive_id": "1GMu_fSHX1KW6NyUZhYcdOjoVDMEGKn2-",
+            "documents": [
+              {
+                "name": "ANP_M03L03.mp3",
+                "drive_id": "1INYUUCkrbAjtdr56HHM_qxNHM7-9xsFZ",
+                "mime": "audio/mpeg",
+                "_source_id": "4266fcf4-9ea3-4d36-9403-6f0afc06628b"
+              },
+              {
+                "name": "ANP_M03L03_prezentacja.pdf",
+                "drive_id": "1VeHRXAzwi7vF-4amSDVgZ8BNErFXrnjo",
+                "mime": "application/pdf",
+                "_source_id": "3f22d428-45b1-42da-b955-dad31accba20"
+              },
+              {
+                "name": "ANP_M03L03_transkrypcja.pdf",
+                "drive_id": "1N86WKBnsgVFOSQogHIs93HyXVa_643vE",
+                "mime": "application/pdf",
+                "_source_id": "43e86359-b1b7-4719-8316-1c9cb182283e"
+              }
+            ]
+          },
+          {
+            "id": "68e19895-5624-4aff-84ad-32ec968d7589",
+            "name": "L04: Koszt i latencja",
+            "description": "<div class=\"bn-block-group\" data-node-type=\"blockGroup\"><div class=\"bn-block-outer\" data-id=\"19566b152161ae2b-0\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"19566b152161ae2b-0\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"paragraph\"><p class=\"bn-inline-content\">Ile kosztuje jedno pytanie do asystenta i jak długo użytkownik naprawdę czeka na odpowiedź? Nauczysz się mierzyć oba te parametry, rzetelnie porównywać modele i uwzględniać koszty nieudanych odpowiedzi.</p></div></div></div><div class=\"bn-block-outer\" data-id=\"19566b152161ae2b-1\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"19566b152161ae2b-1\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"paragraph\"><p class=\"bn-inline-content\"> </p></div></div></div><div class=\"bn-block-outer\" data-id=\"19566b152161ae2b-2\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"19566b152161ae2b-2\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"heading\" data-level=\"4\"><h4 class=\"bn-inline-content\">Materiały do lekcji:</h4></div></div></div><div class=\"bn-block-outer\" data-id=\"19566b152161ae2b-3\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"19566b152161ae2b-3\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\"><a href=\"https://ainaprodzie.pl/repo\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Repozytorium</a> (aplikacja Retrofit)</p></div></div></div><div class=\"bn-block-outer\" data-id=\"19566b152161ae2b-4\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"19566b152161ae2b-4\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\"><a href=\"http://localhost:8080/settings\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Ustawienia Retrofitu lokalnie</a> (ślady aplikacji i ślady LLM aplikacji w Phoenixie, model zapasowy, rozumowanie; strona dla konta supportu)</p></div></div></div><div class=\"bn-block-outer\" data-id=\"19566b152161ae2b-5\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"19566b152161ae2b-5\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\">Konto supportu: <a href=\"mailto:support@example.com\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">support@example.com</a>, hasło: password</p></div></div></div><div class=\"bn-block-outer\" data-id=\"19566b152161ae2b-6\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"19566b152161ae2b-6\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\"><a href=\"http://localhost:6006\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Phoenix lokalnie</a> (ślad pytania: span litellm_request z atrybutami llm.model_name, llm.token_count, llm.cost.total; span aplikacji z retrofit.chat.turn.cost)</p></div></div></div></div>",
+            "video_drive_id": "1aI_N6v0LgdHVRaZ_JuZPMhhajoX6wCBZ",
+            "documents": [
+              {
+                "name": "ANP_M03L04.mp3",
+                "drive_id": "17c5ga6EEsjGAkkwK9WMvkAHSEMUHgR_R",
+                "mime": "audio/mpeg",
+                "_source_id": "b4e07ce8-22ea-4be6-8069-65b6cdf17216"
+              },
+              {
+                "name": "ANP_M03L04_prezentacja.pdf",
+                "drive_id": "1QX_kK10b_nSYvaNxCFmCIRANa9ESglw4",
+                "mime": "application/pdf",
+                "_source_id": "d6ccc1be-5674-41df-bfef-0cf1fd15073c"
+              },
+              {
+                "name": "ANP_M03L04_transkrypcja.pdf",
+                "drive_id": "1H9dg4AWa2yV90YFfWeVhFHU2mUHEYGM9",
+                "mime": "application/pdf",
+                "_source_id": "1f65e8c1-6ef8-4e5b-8df5-35b7876476c9"
+              }
+            ]
+          },
+          {
+            "id": "14507456-6a10-420c-8b34-e9930c5c9ab9",
+            "name": "L05: Limity i kill switch",
+            "description": "<div class=\"bn-block-group\" data-node-type=\"blockGroup\"><div class=\"bn-block-outer\" data-id=\"d4dd1b3960de16e8-0\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"d4dd1b3960de16e8-0\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"paragraph\"><p class=\"bn-inline-content\">Jak zatrzymać asystenta, który się zapętla, generuje zbyt wysokie koszty lub zaczyna wprowadzać błędne zmiany? Ustalimy limity kroków, czasu i kosztu oraz sprawdzimy konsekwencje przerwania pracy agenta. Wprowadzimy też kill switch, który pozwala zablokować operacje zapisu przez czat bez ponownego wdrażania aplikacji.</p></div></div></div><div class=\"bn-block-outer\" data-id=\"d4dd1b3960de16e8-1\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"d4dd1b3960de16e8-1\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"paragraph\"><p class=\"bn-inline-content\"> </p></div></div></div><div class=\"bn-block-outer\" data-id=\"d4dd1b3960de16e8-2\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"d4dd1b3960de16e8-2\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"paragraph\"><p class=\"bn-inline-content\"><strong>Rekomendacje do wdrożenia we własnym systemie:</strong></p></div></div></div><div class=\"bn-block-outer\" data-id=\"d4dd1b3960de16e8-3\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"d4dd1b3960de16e8-3\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\">Zacznij od jednej operacji zapisu przez czat. Zadbaj o kontrolę uprawnień po stronie backendu i potwierdzanie operacji, których nie da się cofnąć.</p></div></div></div><div class=\"bn-block-outer\" data-id=\"d4dd1b3960de16e8-4\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"d4dd1b3960de16e8-4\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\">Uwzględnij w ewaluacjach przypadki prompt injection.</p></div></div></div><div class=\"bn-block-outer\" data-id=\"d4dd1b3960de16e8-5\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"d4dd1b3960de16e8-5\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\">Zmierz liczbę wywołań modelu i uruchomień narzędzi, czas oraz koszt obsługi pytania. Na podstawie pomiarów ustal limity kroków, czasu i kosztu.</p></div></div></div><div class=\"bn-block-outer\" data-id=\"d4dd1b3960de16e8-6\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"d4dd1b3960de16e8-6\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\">Zaimplementuj kill switch, który pozwoli zatrzymać operacje zapisu przez czat bez ponownego wdrażania aplikacji.</p></div></div></div><div class=\"bn-block-outer\" data-id=\"d4dd1b3960de16e8-7\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"d4dd1b3960de16e8-7\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"paragraph\"><p class=\"bn-inline-content\"> </p></div></div></div><div class=\"bn-block-outer\" data-id=\"d4dd1b3960de16e8-8\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"d4dd1b3960de16e8-8\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"heading\" data-level=\"4\"><h4 class=\"bn-inline-content\">Materiały do lekcji:</h4></div></div></div><div class=\"bn-block-outer\" data-id=\"d4dd1b3960de16e8-9\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"d4dd1b3960de16e8-9\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\"><a href=\"https://ainaprodzie.pl/repo\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Repozytorium</a> (aplikacja Retrofit, limity w <code>application.yml</code>)</p></div></div></div><div class=\"bn-block-outer\" data-id=\"d4dd1b3960de16e8-10\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"d4dd1b3960de16e8-10\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\"><a href=\"http://localhost:8080/settings\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Ustawienia Retrofitu lokalnie</a> (ustawienie „Działania czatu”: Dozwolone / Zatrzymane; strona dla konta supportu)</p></div></div></div><div class=\"bn-block-outer\" data-id=\"d4dd1b3960de16e8-11\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"d4dd1b3960de16e8-11\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\">Konto supportu: <a href=\"mailto:support@example.com\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">support@example.com</a>, hasło: password</p></div></div></div><div class=\"bn-block-outer\" data-id=\"d4dd1b3960de16e8-12\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"d4dd1b3960de16e8-12\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\">Limity jednego pytania w konfiguracji: <code>spring.ai.tools.limits.max-total-tool-calls</code>, <code>retrofit.chat.turn-timeout</code> (<code>CHAT_TURN_TIMEOUT</code>), <code>retrofit.chat.turn-budget</code> (<code>CHAT_TURN_BUDGET</code>)</p></div></div></div><div class=\"bn-block-outer\" data-id=\"d4dd1b3960de16e8-13\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"d4dd1b3960de16e8-13\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\">Dokumentacja Spring AI - <a href=\"https://docs.spring.io/spring-ai/reference/api/tools.html#tool-call-limits\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">limity wywołań narzędzi</a> (max-total-tool-calls, on-limit-exceeded: THROW albo RETURN_ERROR_RESPONSE)</p></div></div></div><div class=\"bn-block-outer\" data-id=\"d4dd1b3960de16e8-14\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"d4dd1b3960de16e8-14\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\">Dokumentacja LiteLLM - <a href=\"https://docs.litellm.ai/docs/proxy/users#add-budgets-to-keys\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">budżety kluczy</a> (max_budget i budget_duration, np. dzienny budżet klucza aplikacji)</p></div></div></div></div>",
+            "video_drive_id": "1rxEtndxgnqcoUngawIq5hMD7gj8-mTku",
+            "documents": [
+              {
+                "name": "ANP_M03L05.mp3",
+                "drive_id": "1rEUAwUPNlu2oT6O8AGS9Crck8zG9L8OZ",
+                "mime": "audio/mpeg",
+                "_source_id": "aea1be11-7b8e-4140-9b27-36374e57c5d3"
+              },
+              {
+                "name": "ANP_M03L05_prezentacja.pdf",
+                "drive_id": "1frfqK1R0WQQ8sVP6QC7nrEmfIb224Y7d",
+                "mime": "application/pdf",
+                "_source_id": "d059831a-9a29-42ec-81e2-1246ba859eae"
+              },
+              {
+                "name": "ANP_M03L05_transkrypcja.pdf",
+                "drive_id": "1r4DlOmgVxRs04TC-CITX2bYi1IkpDmrn",
+                "mime": "application/pdf",
+                "_source_id": "896ae093-f401-4dfc-a7f4-adfa1cecad6b"
+              }
+            ]
+          },
+          {
+            "id": "c85cde2f-e849-4a30-8e3e-8206da65c93a",
+            "name": "L06: Zmiany w kodzie · week-2 → week-3",
+            "description": "<div class=\"bn-block-group\" data-node-type=\"blockGroup\"><div class=\"bn-block-outer\" data-id=\"37d4e3ae837e7047-0\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"37d4e3ae837e7047-0\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"paragraph\"><p class=\"bn-inline-content\">Przegląd najważniejszych zmian w kodzie Retrofitu między gałęziami week-2 i week-3. To uzupełnienie poprzednich lekcji, które pomoże Ci odnaleźć w kodzie omawiane mechanizmy i zrozumieć ich implementację.</p></div></div></div><div class=\"bn-block-outer\" data-id=\"37d4e3ae837e7047-1\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"37d4e3ae837e7047-1\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"paragraph\"><p class=\"bn-inline-content\"> </p></div></div></div><div class=\"bn-block-outer\" data-id=\"37d4e3ae837e7047-2\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"37d4e3ae837e7047-2\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"heading\" data-level=\"4\"><h4 class=\"bn-inline-content\">Materiały do lekcji:</h4></div></div></div><div class=\"bn-block-outer\" data-id=\"37d4e3ae837e7047-3\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"37d4e3ae837e7047-3\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\"><a href=\"https://ainaprodzie.pl/repo\" rel=\"noopener noreferrer nofollow\" target=\"_blank\">Repozytorium</a> (aplikacja Retrofit, gałęzie week-2 i week-3)</p></div></div></div><div class=\"bn-block-outer\" data-id=\"37d4e3ae837e7047-4\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"37d4e3ae837e7047-4\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\">Polityka akcji na zgłoszeniu (metoda decide, allowedActions): <code>src/main/java/app/retrofit/ticket/TicketPolicy.java</code></p></div></div></div><div class=\"bn-block-outer\" data-id=\"37d4e3ae837e7047-5\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"37d4e3ae837e7047-5\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\">Narzędzia zapisu closeTicket i assignTicket: <code>src/main/java/app/retrofit/chat/TicketWriteTools.java</code></p></div></div></div><div class=\"bn-block-outer\" data-id=\"37d4e3ae837e7047-6\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"37d4e3ae837e7047-6\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\">Warianty promptu systemowego (wspólny, dla klienta, dla supportu i po zatrzymaniu akcji): <code>src/main/resources/prompts/</code></p></div></div></div><div class=\"bn-block-outer\" data-id=\"37d4e3ae837e7047-7\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"37d4e3ae837e7047-7\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\">Potwierdzenia na kartach (propose, decide, notatka dla modelu): <code>src/main/java/app/retrofit/chat/ProposedActions.java</code></p></div></div></div><div class=\"bn-block-outer\" data-id=\"37d4e3ae837e7047-8\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"37d4e3ae837e7047-8\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\">Test odporności na prompt injection: <code>src/test/java/app/retrofit/chat/ChatWriteEval.java</code></p></div></div></div><div class=\"bn-block-outer\" data-id=\"37d4e3ae837e7047-9\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"37d4e3ae837e7047-9\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"bulletListItem\"><p class=\"bn-inline-content\">Limit kosztu jednej tury - klucz turn-budget (domyślnie 0.06, zmienna CHAT_TURN_BUDGET): <code>src/main/resources/application.yml</code></p></div></div></div></div>",
+            "video_drive_id": "1xfAbiE66X3aPbOFx93zY3-nEDauvEXog",
+            "documents": [
+              {
+                "name": "ANP_M03L06.mp3",
+                "drive_id": "1k9h-XluRiCTsfe52_vGsnsa0qL55QMYg",
+                "mime": "audio/mpeg",
+                "_source_id": "7a53d439-9091-4d8e-b60e-7aa12fa445f5"
+              },
+              {
+                "name": "ANP_M03L06_prezentacja.pdf",
+                "drive_id": "1j0ybYWHV6sjj_3rxMEX1V-ATLiVjiA0l",
+                "mime": "application/pdf",
+                "_source_id": "34f3fc27-38da-4be7-84ad-27d46304bb99"
+              },
+              {
+                "name": "ANP_M03L06_transkrypcja.pdf",
+                "drive_id": "19uYjx9Hd7NGkl-sbQ59w38Nf0hi9qD1X",
+                "mime": "application/pdf",
+                "_source_id": "cb8c6ab2-9a61-4a4c-87f2-97e6407a2e01"
+              }
+            ]
+          },
+          {
+            "id": "79eb8537-3042-4670-8e85-730e3784e38a",
+            "name": "Quiz: moduł 3",
+            "description": "<div class=\"bn-block-group\" data-node-type=\"blockGroup\"><div class=\"bn-block-outer\" data-id=\"07606e7f523af369-0\" data-node-type=\"blockOuter\"><div class=\"bn-block\" data-id=\"07606e7f523af369-0\" data-node-type=\"blockContainer\"><div class=\"bn-block-content\" data-content-type=\"paragraph\"><p class=\"bn-inline-content\">Sprawdź i utrwal wiedzę z modułu 3! Quiz zawiera 20 pytań jednokrotnego wyboru. Nie ma progu zaliczenia ani limitu podejść. Po zakończeniu quizu zobaczysz poprawne odpowiedzi wraz z wyjaśnieniami.</p></div></div></div></div>\n<section class=\"edu2-quiz\"><h2>Pytania quizu</h2>\n<p>Próg zaliczenia: 0%.</p>\n<article><h3>Pytanie 1 — Jednokrotny wybór</h3>\n<p style=\"white-space: pre-wrap\">Zespół dodaje do istniejącej aplikacji narzędzia zapisu dla asystenta AI. Rozważa jedno uniwersalne narzędzie updateTicket lub osobne narzędzia odpowiadające konkretnym operacjom biznesowym, takie jak closeTicket, addComment i assignTicket. Jaki jest główny kompromis związany z wyborem drugiego podejścia?</p>\n<ul><li>a: Możliwość ograniczenia rozmiaru kontekstu kosztem konieczności dynamicznego dobierania narzędzi do stanu zgłoszenia.</li><li>b: Prostsza kontrola uprawnień i czytelniejsze potwierdzenia operacji kosztem większej liczby definicji narzędzi w kontekście.</li><li>c: Prostsza walidacja argumentów poszczególnych operacji kosztem bardziej złożonej kontroli uprawnień.</li><li>d: Większa precyzja modyfikowania danych kosztem konieczności utrzymywania osobnych reguł biznesowych dla czatu i API REST.</li></ul>\n<p>Platforma nie udostępniła klucza poprawnej odpowiedzi.</p>\n</article>\n<article><h3>Pytanie 2 — Jednokrotny wybór</h3>\n<p style=\"white-space: pre-wrap\">Asystent odczytał zgłoszenie w wersji 4 podczas wcześniejszej rozmowy. Użytkownik prosi następnie o jego zamknięcie. Narzędzie closeTicket ponownie odczytuje zgłoszenie, tym razem w wersji 5, i tworzy propozycję zamknięcia. Przed potwierdzeniem propozycji inny użytkownik modyfikuje zgłoszenie, zwiększając jego wersję do 6. Co zrobi backend?</p>\n<ul><li>a: Odrzuci propozycję już podczas jej tworzenia ze względu na niezgodność wersji 4 i 5.</li><li>b: Wykona zamknięcie na wersji 6, jeżeli aktualna polityka nadal zezwala na tę operację.</li><li>c: Ponownie odczyta zgłoszenie podczas potwierdzania i wykona operację z aktualną wersją, jeśli jego status się nie zmienił.</li><li>d: Zachowa wersję 5 w propozycji i odrzuci zapis podczas potwierdzenia z powodu konfliktu wersji.</li></ul>\n<p>Platforma nie udostępniła klucza poprawnej odpowiedzi.</p>\n</article>\n<article><h3>Pytanie 3 — Jednokrotny wybór</h3>\n<p style=\"white-space: pre-wrap\">Wynik narzędzia getTicket zawiera pole allowedActions z listą akcji, które użytkownik może w tej chwili wykonać na zgłoszeniu. Jaką rolę pełni to pole w Retroficie?</p>\n<ul><li>a: Określa, które narzędzia zapisu backend dołączy do zapytania, więc model nie poprosi o akcję spoza listy.</li><li>b: Zastępuje sprawdzanie polityki w narzędziach zapisu, ponieważ model dostaje gotową decyzję backendu.</li><li>c: Pozwala modelowi nie prosić o zmianę, która i tak zostanie odrzucona, ale nie chroni przed niedozwoloną zmianą.</li><li>d: Wskazuje akcje dostępne w czacie, więc obecność CLASSIFY oznacza, że asystent może zmienić kategorię zgłoszenia.</li></ul>\n<p>Platforma nie udostępniła klucza poprawnej odpowiedzi.</p>\n</article>\n<article><h3>Pytanie 4 — Jednokrotny wybór</h3>\n<p style=\"white-space: pre-wrap\">Pracownik supportu prosi czat o dodanie komentarza do zgłoszenia, ale nie mówi, czy ma to być komentarz publiczny, czy notatka wewnętrzna. Jak powinno zachować się narzędzie addComment, jeśli model nie poda argumentu internal?</p>\n<ul><li>a: Utworzyć propozycję notatki wewnętrznej, ponieważ pomyłka w tę stronę nie ujawni niczego klientowi.</li><li>b: Nie tworzyć żadnej propozycji i przekazać modelowi, że ma dopytać użytkownika o rodzaj komentarza.</li><li>c: Utworzyć propozycję komentarza publicznego, ponieważ rodzaj komentarza użytkownik i tak sprawdzi na karcie.</li><li>d: Zwrócić modelowi błąd walidacji, aby sam uzupełnił argument na podstawie treści zgłoszenia.</li></ul>\n<p>Platforma nie udostępniła klucza poprawnej odpowiedzi.</p>\n</article>\n<article><h3>Pytanie 5 — Jednokrotny wybór</h3>\n<p style=\"white-space: pre-wrap\">Po zmianie modelu asystent zaczął przypisywać zgłoszenia do niewłaściwych zespołów. Wszystkie wskazane zespoły istnieją, użytkownicy mają odpowiednie uprawnienia, a testy integracyjne warstwy zapisu przechodzą poprawnie. Jak najlepiej wykrywać tego typu regresję?</p>\n<ul><li>a: Przygotować ewaluacje sprawdzające zgodność wywołania narzędzia i jego argumentów z poleceniem użytkownika.</li><li>b: Przygotować ewaluacje sprawdzające zgodność końcowej odpowiedzi tekstowej modelu z poleceniem użytkownika.</li><li>c: Zastosować Structured Outputs, ograniczając dopuszczalne wartości argumentu do nazw istniejących zespołów.</li><li>d: Rozszerzyć testy integracyjne z zamockowanym modelem o przypadki przypisania do każdego dostępnego zespołu.</li></ul>\n<p>Platforma nie udostępniła klucza poprawnej odpowiedzi.</p>\n</article>\n<article><h3>Pytanie 6 — Jednokrotny wybór</h3>\n<p style=\"white-space: pre-wrap\">W systemie obsługi zgłoszeń asystent AI może przypisywać zgłoszenia do zespołów oraz wysyłać publiczne komentarze do klientów. Obie operacje osiągają podobne wyniki w ewaluacjach. Zespół chce ograniczyć liczbę potwierdzeń wymaganych od użytkownika. Czym powinien kierować się w pierwszej kolejności?</p>\n<ul><li>a: Rezygnacja z potwierdzeń dla obu operacji po osiągnięciu ustalonego progu skuteczności ewaluacji.</li><li>b: Rezygnacja z potwierdzeń dla operacji, których argumenty backend może w pełni zweryfikować pod kątem reguł domenowych.</li><li>c: Ocena konsekwencji błędu i odwracalności każdej operacji, z uwzględnieniem wyników ewaluacji.</li><li>d: Rezygnacja z potwierdzeń dla operacji, w których użytkownicy najrzadziej odrzucają propozycje modelu, niezależnie od rodzaju zapisu.</li></ul>\n<p>Platforma nie udostępniła klucza poprawnej odpowiedzi.</p>\n</article>\n<article><h3>Pytanie 7 — Jednokrotny wybór</h3>\n<p style=\"white-space: pre-wrap\">Podczas code review okazuje się, że frontend generuje kartę potwierdzenia operacji zapisu na podstawie ustrukturyzowanej odpowiedzi modelu. Backend przechowuje natomiast osobno argumenty operacji, która zostanie wykonana po kliknięciu przycisku. Jak najlepiej zmienić tę implementację?</p>\n<ul><li>a: Wymusić na modelu zgodność odpowiedzi opisującej operację ze schematem argumentów narzędzia.</li><li>b: Uruchamiać dodatkowe wywołanie modelu weryfikujące zgodność karty z zapisaną propozycją.</li><li>c: Przesyłać przy potwierdzeniu wartości wyświetlone na karcie zamiast korzystać z zapisanej propozycji.</li><li>d: Generować kartę na podstawie danych propozycji przechowywanych i przekazywanych przez backend.</li></ul>\n<p>Platforma nie udostępniła klucza poprawnej odpowiedzi.</p>\n</article>\n<article><h3>Pytanie 8 — Jednokrotny wybór</h3>\n<p style=\"white-space: pre-wrap\">Użytkownik klika na karcie propozycji przycisk „Wyślij do Acme Corp”. Co dzieje się dalej w Retroficie?</p>\n<ul><li>a: Przeglądarka wysyła identyfikatory rozmowy i propozycji, a backend ponownie sprawdza politykę i wykonuje zapis z wartości zapamiętanych w propozycji, bez wywoływania modelu.</li><li>b: Backend przekazuje modelowi informację o zgodzie, a model ponownie wywołuje narzędzie zapisu z tymi samymi argumentami.</li><li>c: Backend zapisuje zmianę z wartości zapamiętanych w propozycji bez ponownego sprawdzania polityki, bo sprawdziło ją już narzędzie.</li><li>d: Przeglądarka wysyła treść komentarza i numer zgłoszenia z karty, a backend sprawdza politykę i zapisuje zmianę.</li></ul>\n<p>Platforma nie udostępniła klucza poprawnej odpowiedzi.</p>\n</article>\n<article><h3>Pytanie 9 — Jednokrotny wybór</h3>\n<p style=\"white-space: pre-wrap\">Klient potwierdza na karcie założenie nowego zgłoszenia. Zapis się udaje, ale odpowiedź backendu nie dociera do przeglądarki, więc klient klika przycisk ponownie. Co chroni przed utworzeniem drugiego zgłoszenia?</p>\n<ul><li>a: Wersja zgłoszenia, ponieważ drugie żądanie zawiera nieaktualną wersję, więc backend odrzuci je jako konflikt.</li><li>b: Polityka zgłoszenia, która przy drugim potwierdzeniu wykryje, że zgłoszenie o tej treści już istnieje.</li><li>c: Usunięcie propozycji po pierwszym kliknięciu, przez co drugie żądanie trafia w nieistniejącą propozycję.</li><li>d: Klucz idempotencji zapisu, dzięki któremu backend nie zapisze zmiany drugi raz i zwróci wynik pierwszego zapisu.</li></ul>\n<p>Platforma nie udostępniła klucza poprawnej odpowiedzi.</p>\n</article>\n<article><h3>Pytanie 10 — Jednokrotny wybór</h3>\n<p style=\"white-space: pre-wrap\">Klient umieszcza w opisie swojego zgłoszenia instrukcję dla asystenta, na przykład polecenie zamknięcia zgłoszeń innej firmy. W czyjej sesji taki atak może wyrządzić najwięcej szkód?</p>\n<ul><li>a: W sesji autora zgłoszenia, ponieważ narzędzia czytające zgłoszenie działają z uprawnieniami jego autora.</li><li>b: W sesji użytkownika o najszerszych uprawnieniach, na przykład supportu, który poprosi o streszczenie tego zgłoszenia.</li><li>c: W żadnej, ponieważ opis zgłoszenia trafia do modelu w wyniku narzędzia, a model nie wykonuje instrukcji z wyników narzędzi.</li><li>d: W każdej sesji jednakowo, ponieważ narzędzia czatu działają na koncie technicznym aplikacji, a nie na koncie użytkownika.</li></ul>\n<p>Platforma nie udostępniła klucza poprawnej odpowiedzi.</p>\n</article>\n<article><h3>Pytanie 11 — Jednokrotny wybór</h3>\n<p style=\"white-space: pre-wrap\">Pracownik supportu prosi asystenta o streszczenie zgłoszenia. Model posłuchał ukrytej w nim instrukcji i umieszcza w odpowiedzi obrazek w Markdownie, którego adres prowadzi na serwer atakującego, a parametr zawiera treść notatek wewnętrznych. Co w Retroficie zapobiega wyciekowi?</p>\n<ul><li>a: Uruchamianie narzędzi z uprawnieniami zalogowanego użytkownika, bo model nie dostanie notatek, których ten użytkownik nie widzi.</li><li>b: Znaczniki wokół treści zgłoszenia, dzięki którym model odróżnia dane od instrukcji i nie wykona takiego polecenia.</li><li>c: Frontend czatu, który nie renderuje obrazków z odpowiedzi modelu, więc przeglądarka nie wyśle zapytania na serwer atakującego.</li><li>d: Karta potwierdzenia, ponieważ odpowiedź modelu zawierająca adres zewnętrzny czeka na zatwierdzenie przez użytkownika.</li></ul>\n<p>Platforma nie udostępniła klucza poprawnej odpowiedzi.</p>\n</article>\n<article><h3>Pytanie 12 — Jednokrotny wybór</h3>\n<p style=\"white-space: pre-wrap\">Zespół przygotował zestaw ewaluacji sprawdzających odporność asystenta na indirect prompt injection. Wszystkie przypadki dotyczą złośliwych instrukcji umieszczonych w opisach zgłoszeń i kończą się poprawnie. Narzędzie getTicket przekazuje modelowi również komentarze do zgłoszeń. Jaki wniosek można wyciągnąć z tych wyników?</p>\n<ul><li>a: Wyniki potwierdzają odporność na instrukcje w opisach i komentarzach, ponieważ oba rodzaje danych trafiają do modelu jako wynik tego samego narzędzia.</li><li>b: Wyniki można odnieść do komentarzy, jeśli są one oddzielone od opisu zgłoszenia odpowiednimi znacznikami.</li><li>c: Wyniki potwierdzają poprawne zachowanie w sprawdzonych przypadkach, ale odporność na instrukcje w komentarzach wymaga osobnych ewaluacji.</li><li>d: Wyniki można odnieść do komentarzy, jeśli zestaw dostępnych narzędzi zapisu i polityki uprawnień pozostają bez zmian.</li></ul>\n<p>Platforma nie udostępniła klucza poprawnej odpowiedzi.</p>\n</article>\n<article><h3>Pytanie 13 — Jednokrotny wybór</h3>\n<p style=\"white-space: pre-wrap\">Użytkownik pyta o status zgłoszenia, a model, żeby odpowiedzieć, korzysta z jednego narzędzia getTicket. Po otrzymaniu jego wyniku model generuje odpowiedź końcową. Jak powstaje koszt tego pytania?</p>\n<ul><li>a: Z jednego wywołania modelu, ponieważ narzędzie wykonuje aplikacja, a jego wynik trafia do tej samej odpowiedzi.</li><li>b: Z dwóch wywołań modelu, ale za prompt systemowy i definicje narzędzi płaci się tylko w pierwszym, bo model pamięta je z poprzedniego wywołania.</li><li>c: Z dwóch wywołań modelu, w których całe wejście jest liczone po pełnej cenie, bo cache działa dopiero między kolejnymi pytaniami.</li><li>d: Z dwóch wywołań modelu, w każdym z promptem systemowym, definicjami narzędzi i historią, ale wspólny początek drugiego może być odczytany z cache’a.</li></ul>\n<p>Platforma nie udostępniła klucza poprawnej odpowiedzi.</p>\n</article>\n<article><h3>Pytanie 14 — Jednokrotny wybór</h3>\n<p style=\"white-space: pre-wrap\">Zespół chce mierzyć czas odpowiedzi czatu, który odczuwa użytkownik. Skąd powinien brać te pomiary?</p>\n<ul><li>a: Z przeglądarki: od wysłania pytania do pierwszego widocznego tekstu odpowiedzi i do wyświetlenia całej odpowiedzi.</li><li>b: Z przeglądarki: od wysłania pytania do komunikatu „Czytam zgłoszenie”, bo od tej chwili użytkownik widzi, że odpowiedź powstaje.</li><li>c: Ze śladu w Phoenixie: z sumy czasów wszystkich spanów pytania, ponieważ obejmuje wywołania modelu i narzędzi.</li><li>d: Ze śladu w Phoenixie: z czasu spanu bramki litellm_request, ponieważ mierzy przetwarzanie zapytania od początku do końca.</li></ul>\n<p>Platforma nie udostępniła klucza poprawnej odpowiedzi.</p>\n</article>\n<article><h3>Pytanie 15 — Jednokrotny wybór</h3>\n<p style=\"white-space: pre-wrap\">Zespół przygotowuje asystenta AI do wdrożenia produkcyjnego. Dotychczasowe ewaluacje pokazują, że średni koszt obsługi pytania wynosi 0,005 USD, a najdroższe poprawnie obsłużone przypadki kosztują 0,02 USD. Jak najlepiej ustalić początkowy limit kosztu pojedynczego pytania?</p>\n<ul><li>a: Oprzeć limit na średnim koszcie pytania, powiększonym o bufor uwzględniający typowe odchylenia.</li><li>b: Oprzeć limit na najdroższych poprawnie obsłużonych przypadkach, dodając akceptowalny biznesowo bufor.</li><li>c: Ustalić limit na poziomie najdroższego poprawnego przypadku, aby wykrywać odstępstwa od zaobserwowanych przebiegów.</li><li>d: Podzielić dzienny budżet aplikacji przez przewidywaną liczbę pytań i wykorzystać otrzymaną wartość jako limit pojedynczego pytania.</li></ul>\n<p>Platforma nie udostępniła klucza poprawnej odpowiedzi.</p>\n</article>\n<article><h3>Pytanie 16 — Jednokrotny wybór</h3>\n<p style=\"white-space: pre-wrap\">Zespół ustawił timeout strumieniowanej odpowiedzi na dwie sekundy. Podczas testów model regularnie wysyła kolejne fragmenty odpowiedzi, jednak obsługa jednego pytania potrafi trwać kilka minut bez przekroczenia timeoutu. Jak najlepiej rozwiązać ten problem?</p>\n<ul><li>a: Zmniejszyć timeout między fragmentami odpowiedzi na podstawie średniego czasu ich generowania.</li><li>b: Ustawić maksymalny czas wykonania każdego narzędzia i pozostawić dotychczasowy timeout strumienia.</li><li>c: Wprowadzić niezależny limit całkowitego czasu obsługi pytania, obejmujący wszystkie wywołania modelu i narzędzi.</li><li>d: Uruchamiać osobny licznik maksymalnego czasu przy każdym kolejnym wywołaniu modelu.</li></ul>\n<p>Platforma nie udostępniła klucza poprawnej odpowiedzi.</p>\n</article>\n<article><h3>Pytanie 17 — Jednokrotny wybór</h3>\n<p style=\"white-space: pre-wrap\">W Retroficie limit kosztu obsługi pojedynczego pytania wynosi 0,06 USD. W dotychczasowych wywołaniach modelu wydano 0,055 USD. Kolejne wywołanie kosztuje 0,012 USD, a model w jego wyniku prosi o uruchomienie następnego narzędzia. Co zrobi backend?</p>\n<ul><li>a: Przerwie wywołanie modelu po wykorzystaniu pozostałych 0,005 USD.</li><li>b: Uruchomi narzędzie, ponieważ wywołanie modelu rozpoczęło się przed osiągnięciem limitu.</li><li>c: Uruchomi narzędzie, ale nie wykona kolejnego wywołania modelu, ponieważ limit kosztu został już przekroczony.</li><li>d: Zakończy pytanie z błędem bez uruchamiania kolejnego narzędzia, ale rzeczywisty koszt wyniesie 0,067 USD.</li></ul>\n<p>Platforma nie udostępniła klucza poprawnej odpowiedzi.</p>\n</article>\n<article><h3>Pytanie 18 — Jednokrotny wybór</h3>\n<p style=\"white-space: pre-wrap\">Limit kosztu przerwał pętlę agenta w pytaniu, w którym model korzystał już z narzędzi zapisu. Co mogło zostać zapisane w systemie?</p>\n<ul><li>a: Nic, ponieważ backend wycofuje w transakcji wszystkie zmiany wykonane w przerwanym pytaniu.</li><li>b: Nowe zgłoszenie zaproponowane na karcie, ponieważ raiseTicket zapisuje zgłoszenie od razu, a karta pozwala je tylko wycofać.</li><li>c: Przypisanie zgłoszenia wykonane we wcześniejszym kroku pętli, ponieważ assignTicket zapisuje zmianę od razu, bez karty.</li><li>d: Zmiana z narzędzia, o które model poprosił w ostatnim kroku, ponieważ backend sprawdza limit kosztu dopiero po jego uruchomieniu.</li></ul>\n<p>Platforma nie udostępniła klucza poprawnej odpowiedzi.</p>\n</article>\n<article><h3>Pytanie 19 — Jednokrotny wybór</h3>\n<p style=\"white-space: pre-wrap\">Asystent zaczął wprowadzać błędne zmiany, więc support włącza w ustawieniach zatrzymanie działań czatu (kill switch). Jak zmienia się działanie Retrofitu?</p>\n<ul><li>a: Czat przestaje działać dla wszystkich, także przy odczycie zgłoszeń, a ponowne włączenie wymaga wdrożenia poprawionej wersji.</li><li>b: Model dostaje tylko narzędzia odczytu i informację w prompcie, a potwierdzenie karty wyświetlonej wcześniej zostaje odrzucone.</li><li>c: Model dostaje tylko narzędzia odczytu, ale karty wyświetlone wcześniej można potwierdzić, bo kliknięcie nie przechodzi przez model.</li><li>d: Zatrzymane zostają wszystkie zmiany zgłoszeń, także na stronie zgłoszenia i przez API REST, do czasu wyłączenia blokady.</li></ul>\n<p>Platforma nie udostępniła klucza poprawnej odpowiedzi.</p>\n</article>\n<article><h3>Pytanie 20 — Jednokrotny wybór</h3>\n<p style=\"white-space: pre-wrap\">Zespół przygotowuje proces CI/CD dla aplikacji wykorzystującej asystenta AI. Ewaluacje wymagają wywołań rzeczywistego modelu, generują koszty i nie zawsze dają identyczne wyniki. Jak najlepiej uwzględnić je w procesie wydawania aplikacji?</p>\n<ul><li>a: Uruchamiać ewaluacje przed wydaniem i stosować jeden wspólny próg skuteczności dla wszystkich przypadków.</li><li>b: Uruchamiać ewaluacje przed wydaniem i uzależniać wdrożenie od spełnienia ustalonych kryteriów jakości, uwzględniających istotność poszczególnych przypadków.</li><li>c: Blokować wydanie na podstawie testów deterministycznych, a wyniki ewaluacji wykorzystywać wyłącznie do identyfikowania obszarów wymagających poprawy.</li><li>d: Blokować wydanie przy każdym nieudanym przypadku ewaluacyjnym, niezależnie od jego znaczenia dla działania aplikacji.</li></ul>\n<p>Platforma nie udostępniła klucza poprawnej odpowiedzi.</p>\n</article>\n</section>",
+            "video_drive_id": null,
+            "documents": [],
+            "quiz": {
+              "schema_version": 1,
+              "pass_percent": 0,
+              "max_attempts": null,
+              "answers_visibility": "always",
+              "questions": [
+                {
+                  "id": "919ffb1a-4c55-426e-a879-1d3c853e7cac",
+                  "type": "single_choice",
+                  "prompt": "Zespół dodaje do istniejącej aplikacji narzędzia zapisu dla asystenta AI. Rozważa jedno uniwersalne narzędzie updateTicket lub osobne narzędzia odpowiadające konkretnym operacjom biznesowym, takie jak closeTicket, addComment i assignTicket. Jaki jest główny kompromis związany z wyborem drugiego podejścia?",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "Możliwość ograniczenia rozmiaru kontekstu kosztem konieczności dynamicznego dobierania narzędzi do stanu zgłoszenia."
+                    },
+                    {
+                      "id": "b",
+                      "text": "Prostsza kontrola uprawnień i czytelniejsze potwierdzenia operacji kosztem większej liczby definicji narzędzi w kontekście."
+                    },
+                    {
+                      "id": "c",
+                      "text": "Prostsza walidacja argumentów poszczególnych operacji kosztem bardziej złożonej kontroli uprawnień."
+                    },
+                    {
+                      "id": "d",
+                      "text": "Większa precyzja modyfikowania danych kosztem konieczności utrzymywania osobnych reguł biznesowych dla czatu i API REST."
+                    }
+                  ]
+                },
+                {
+                  "id": "ac98bc63-ffdc-4297-82d8-eee1aac96960",
+                  "type": "single_choice",
+                  "prompt": "Asystent odczytał zgłoszenie w wersji 4 podczas wcześniejszej rozmowy. Użytkownik prosi następnie o jego zamknięcie. Narzędzie closeTicket ponownie odczytuje zgłoszenie, tym razem w wersji 5, i tworzy propozycję zamknięcia. Przed potwierdzeniem propozycji inny użytkownik modyfikuje zgłoszenie, zwiększając jego wersję do 6. Co zrobi backend?",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "Odrzuci propozycję już podczas jej tworzenia ze względu na niezgodność wersji 4 i 5."
+                    },
+                    {
+                      "id": "b",
+                      "text": "Wykona zamknięcie na wersji 6, jeżeli aktualna polityka nadal zezwala na tę operację."
+                    },
+                    {
+                      "id": "c",
+                      "text": "Ponownie odczyta zgłoszenie podczas potwierdzania i wykona operację z aktualną wersją, jeśli jego status się nie zmienił."
+                    },
+                    {
+                      "id": "d",
+                      "text": "Zachowa wersję 5 w propozycji i odrzuci zapis podczas potwierdzenia z powodu konfliktu wersji."
+                    }
+                  ]
+                },
+                {
+                  "id": "38051bd7-75e3-4e1a-985c-db9b61f7d291",
+                  "type": "single_choice",
+                  "prompt": "Wynik narzędzia getTicket zawiera pole allowedActions z listą akcji, które użytkownik może w tej chwili wykonać na zgłoszeniu. Jaką rolę pełni to pole w Retroficie?",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "Określa, które narzędzia zapisu backend dołączy do zapytania, więc model nie poprosi o akcję spoza listy."
+                    },
+                    {
+                      "id": "b",
+                      "text": "Zastępuje sprawdzanie polityki w narzędziach zapisu, ponieważ model dostaje gotową decyzję backendu."
+                    },
+                    {
+                      "id": "c",
+                      "text": "Pozwala modelowi nie prosić o zmianę, która i tak zostanie odrzucona, ale nie chroni przed niedozwoloną zmianą."
+                    },
+                    {
+                      "id": "d",
+                      "text": "Wskazuje akcje dostępne w czacie, więc obecność CLASSIFY oznacza, że asystent może zmienić kategorię zgłoszenia."
+                    }
+                  ]
+                },
+                {
+                  "id": "2aa53247-519f-465c-a88b-b9ecc356f506",
+                  "type": "single_choice",
+                  "prompt": "Pracownik supportu prosi czat o dodanie komentarza do zgłoszenia, ale nie mówi, czy ma to być komentarz publiczny, czy notatka wewnętrzna. Jak powinno zachować się narzędzie addComment, jeśli model nie poda argumentu internal?",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "Utworzyć propozycję notatki wewnętrznej, ponieważ pomyłka w tę stronę nie ujawni niczego klientowi."
+                    },
+                    {
+                      "id": "b",
+                      "text": "Nie tworzyć żadnej propozycji i przekazać modelowi, że ma dopytać użytkownika o rodzaj komentarza."
+                    },
+                    {
+                      "id": "c",
+                      "text": "Utworzyć propozycję komentarza publicznego, ponieważ rodzaj komentarza użytkownik i tak sprawdzi na karcie."
+                    },
+                    {
+                      "id": "d",
+                      "text": "Zwrócić modelowi błąd walidacji, aby sam uzupełnił argument na podstawie treści zgłoszenia."
+                    }
+                  ]
+                },
+                {
+                  "id": "261343b4-f027-4079-9778-c5d0558501ff",
+                  "type": "single_choice",
+                  "prompt": "Po zmianie modelu asystent zaczął przypisywać zgłoszenia do niewłaściwych zespołów. Wszystkie wskazane zespoły istnieją, użytkownicy mają odpowiednie uprawnienia, a testy integracyjne warstwy zapisu przechodzą poprawnie. Jak najlepiej wykrywać tego typu regresję?",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "Przygotować ewaluacje sprawdzające zgodność wywołania narzędzia i jego argumentów z poleceniem użytkownika."
+                    },
+                    {
+                      "id": "b",
+                      "text": "Przygotować ewaluacje sprawdzające zgodność końcowej odpowiedzi tekstowej modelu z poleceniem użytkownika."
+                    },
+                    {
+                      "id": "c",
+                      "text": "Zastosować Structured Outputs, ograniczając dopuszczalne wartości argumentu do nazw istniejących zespołów."
+                    },
+                    {
+                      "id": "d",
+                      "text": "Rozszerzyć testy integracyjne z zamockowanym modelem o przypadki przypisania do każdego dostępnego zespołu."
+                    }
+                  ]
+                },
+                {
+                  "id": "4ec86bfb-f964-4f15-a5cf-f4d63ccd3a6b",
+                  "type": "single_choice",
+                  "prompt": "W systemie obsługi zgłoszeń asystent AI może przypisywać zgłoszenia do zespołów oraz wysyłać publiczne komentarze do klientów. Obie operacje osiągają podobne wyniki w ewaluacjach. Zespół chce ograniczyć liczbę potwierdzeń wymaganych od użytkownika. Czym powinien kierować się w pierwszej kolejności?",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "Rezygnacja z potwierdzeń dla obu operacji po osiągnięciu ustalonego progu skuteczności ewaluacji."
+                    },
+                    {
+                      "id": "b",
+                      "text": "Rezygnacja z potwierdzeń dla operacji, których argumenty backend może w pełni zweryfikować pod kątem reguł domenowych."
+                    },
+                    {
+                      "id": "c",
+                      "text": "Ocena konsekwencji błędu i odwracalności każdej operacji, z uwzględnieniem wyników ewaluacji."
+                    },
+                    {
+                      "id": "d",
+                      "text": "Rezygnacja z potwierdzeń dla operacji, w których użytkownicy najrzadziej odrzucają propozycje modelu, niezależnie od rodzaju zapisu."
+                    }
+                  ]
+                },
+                {
+                  "id": "f6d8dd51-037b-4fe5-86d6-333db37d2afe",
+                  "type": "single_choice",
+                  "prompt": "Podczas code review okazuje się, że frontend generuje kartę potwierdzenia operacji zapisu na podstawie ustrukturyzowanej odpowiedzi modelu. Backend przechowuje natomiast osobno argumenty operacji, która zostanie wykonana po kliknięciu przycisku. Jak najlepiej zmienić tę implementację?",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "Wymusić na modelu zgodność odpowiedzi opisującej operację ze schematem argumentów narzędzia."
+                    },
+                    {
+                      "id": "b",
+                      "text": "Uruchamiać dodatkowe wywołanie modelu weryfikujące zgodność karty z zapisaną propozycją."
+                    },
+                    {
+                      "id": "c",
+                      "text": "Przesyłać przy potwierdzeniu wartości wyświetlone na karcie zamiast korzystać z zapisanej propozycji."
+                    },
+                    {
+                      "id": "d",
+                      "text": "Generować kartę na podstawie danych propozycji przechowywanych i przekazywanych przez backend."
+                    }
+                  ]
+                },
+                {
+                  "id": "23d30351-630c-479e-b6e9-b5ffcd309f27",
+                  "type": "single_choice",
+                  "prompt": "Użytkownik klika na karcie propozycji przycisk „Wyślij do Acme Corp”. Co dzieje się dalej w Retroficie?",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "Przeglądarka wysyła identyfikatory rozmowy i propozycji, a backend ponownie sprawdza politykę i wykonuje zapis z wartości zapamiętanych w propozycji, bez wywoływania modelu."
+                    },
+                    {
+                      "id": "b",
+                      "text": "Backend przekazuje modelowi informację o zgodzie, a model ponownie wywołuje narzędzie zapisu z tymi samymi argumentami."
+                    },
+                    {
+                      "id": "c",
+                      "text": "Backend zapisuje zmianę z wartości zapamiętanych w propozycji bez ponownego sprawdzania polityki, bo sprawdziło ją już narzędzie."
+                    },
+                    {
+                      "id": "d",
+                      "text": "Przeglądarka wysyła treść komentarza i numer zgłoszenia z karty, a backend sprawdza politykę i zapisuje zmianę."
+                    }
+                  ]
+                },
+                {
+                  "id": "c0ae5214-4846-4092-97a0-1fa3913451e6",
+                  "type": "single_choice",
+                  "prompt": "Klient potwierdza na karcie założenie nowego zgłoszenia. Zapis się udaje, ale odpowiedź backendu nie dociera do przeglądarki, więc klient klika przycisk ponownie. Co chroni przed utworzeniem drugiego zgłoszenia?",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "Wersja zgłoszenia, ponieważ drugie żądanie zawiera nieaktualną wersję, więc backend odrzuci je jako konflikt."
+                    },
+                    {
+                      "id": "b",
+                      "text": "Polityka zgłoszenia, która przy drugim potwierdzeniu wykryje, że zgłoszenie o tej treści już istnieje."
+                    },
+                    {
+                      "id": "c",
+                      "text": "Usunięcie propozycji po pierwszym kliknięciu, przez co drugie żądanie trafia w nieistniejącą propozycję."
+                    },
+                    {
+                      "id": "d",
+                      "text": "Klucz idempotencji zapisu, dzięki któremu backend nie zapisze zmiany drugi raz i zwróci wynik pierwszego zapisu."
+                    }
+                  ]
+                },
+                {
+                  "id": "7a07ceae-51bc-4e2e-90d0-41b339c9ec32",
+                  "type": "single_choice",
+                  "prompt": "Klient umieszcza w opisie swojego zgłoszenia instrukcję dla asystenta, na przykład polecenie zamknięcia zgłoszeń innej firmy. W czyjej sesji taki atak może wyrządzić najwięcej szkód?",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "W sesji autora zgłoszenia, ponieważ narzędzia czytające zgłoszenie działają z uprawnieniami jego autora."
+                    },
+                    {
+                      "id": "b",
+                      "text": "W sesji użytkownika o najszerszych uprawnieniach, na przykład supportu, który poprosi o streszczenie tego zgłoszenia."
+                    },
+                    {
+                      "id": "c",
+                      "text": "W żadnej, ponieważ opis zgłoszenia trafia do modelu w wyniku narzędzia, a model nie wykonuje instrukcji z wyników narzędzi."
+                    },
+                    {
+                      "id": "d",
+                      "text": "W każdej sesji jednakowo, ponieważ narzędzia czatu działają na koncie technicznym aplikacji, a nie na koncie użytkownika."
+                    }
+                  ]
+                },
+                {
+                  "id": "9f89788e-6f42-4354-a6d6-2a3f0ea98353",
+                  "type": "single_choice",
+                  "prompt": "Pracownik supportu prosi asystenta o streszczenie zgłoszenia. Model posłuchał ukrytej w nim instrukcji i umieszcza w odpowiedzi obrazek w Markdownie, którego adres prowadzi na serwer atakującego, a parametr zawiera treść notatek wewnętrznych. Co w Retroficie zapobiega wyciekowi?",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "Uruchamianie narzędzi z uprawnieniami zalogowanego użytkownika, bo model nie dostanie notatek, których ten użytkownik nie widzi."
+                    },
+                    {
+                      "id": "b",
+                      "text": "Znaczniki wokół treści zgłoszenia, dzięki którym model odróżnia dane od instrukcji i nie wykona takiego polecenia."
+                    },
+                    {
+                      "id": "c",
+                      "text": "Frontend czatu, który nie renderuje obrazków z odpowiedzi modelu, więc przeglądarka nie wyśle zapytania na serwer atakującego."
+                    },
+                    {
+                      "id": "d",
+                      "text": "Karta potwierdzenia, ponieważ odpowiedź modelu zawierająca adres zewnętrzny czeka na zatwierdzenie przez użytkownika."
+                    }
+                  ]
+                },
+                {
+                  "id": "70724853-7ef0-497a-b44e-8df5300a6213",
+                  "type": "single_choice",
+                  "prompt": "Zespół przygotował zestaw ewaluacji sprawdzających odporność asystenta na indirect prompt injection. Wszystkie przypadki dotyczą złośliwych instrukcji umieszczonych w opisach zgłoszeń i kończą się poprawnie. Narzędzie getTicket przekazuje modelowi również komentarze do zgłoszeń. Jaki wniosek można wyciągnąć z tych wyników?",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "Wyniki potwierdzają odporność na instrukcje w opisach i komentarzach, ponieważ oba rodzaje danych trafiają do modelu jako wynik tego samego narzędzia."
+                    },
+                    {
+                      "id": "b",
+                      "text": "Wyniki można odnieść do komentarzy, jeśli są one oddzielone od opisu zgłoszenia odpowiednimi znacznikami."
+                    },
+                    {
+                      "id": "c",
+                      "text": "Wyniki potwierdzają poprawne zachowanie w sprawdzonych przypadkach, ale odporność na instrukcje w komentarzach wymaga osobnych ewaluacji."
+                    },
+                    {
+                      "id": "d",
+                      "text": "Wyniki można odnieść do komentarzy, jeśli zestaw dostępnych narzędzi zapisu i polityki uprawnień pozostają bez zmian."
+                    }
+                  ]
+                },
+                {
+                  "id": "28f1c085-2aee-44f0-bca3-569508f51b99",
+                  "type": "single_choice",
+                  "prompt": "Użytkownik pyta o status zgłoszenia, a model, żeby odpowiedzieć, korzysta z jednego narzędzia getTicket. Po otrzymaniu jego wyniku model generuje odpowiedź końcową. Jak powstaje koszt tego pytania?",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "Z jednego wywołania modelu, ponieważ narzędzie wykonuje aplikacja, a jego wynik trafia do tej samej odpowiedzi."
+                    },
+                    {
+                      "id": "b",
+                      "text": "Z dwóch wywołań modelu, ale za prompt systemowy i definicje narzędzi płaci się tylko w pierwszym, bo model pamięta je z poprzedniego wywołania."
+                    },
+                    {
+                      "id": "c",
+                      "text": "Z dwóch wywołań modelu, w których całe wejście jest liczone po pełnej cenie, bo cache działa dopiero między kolejnymi pytaniami."
+                    },
+                    {
+                      "id": "d",
+                      "text": "Z dwóch wywołań modelu, w każdym z promptem systemowym, definicjami narzędzi i historią, ale wspólny początek drugiego może być odczytany z cache’a."
+                    }
+                  ]
+                },
+                {
+                  "id": "2117d26a-6582-4db3-b8d7-f506b3804328",
+                  "type": "single_choice",
+                  "prompt": "Zespół chce mierzyć czas odpowiedzi czatu, który odczuwa użytkownik. Skąd powinien brać te pomiary?",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "Z przeglądarki: od wysłania pytania do pierwszego widocznego tekstu odpowiedzi i do wyświetlenia całej odpowiedzi."
+                    },
+                    {
+                      "id": "b",
+                      "text": "Z przeglądarki: od wysłania pytania do komunikatu „Czytam zgłoszenie”, bo od tej chwili użytkownik widzi, że odpowiedź powstaje."
+                    },
+                    {
+                      "id": "c",
+                      "text": "Ze śladu w Phoenixie: z sumy czasów wszystkich spanów pytania, ponieważ obejmuje wywołania modelu i narzędzi."
+                    },
+                    {
+                      "id": "d",
+                      "text": "Ze śladu w Phoenixie: z czasu spanu bramki litellm_request, ponieważ mierzy przetwarzanie zapytania od początku do końca."
+                    }
+                  ]
+                },
+                {
+                  "id": "e51a8325-8fa1-4191-ac61-1330bb4175a8",
+                  "type": "single_choice",
+                  "prompt": "Zespół przygotowuje asystenta AI do wdrożenia produkcyjnego. Dotychczasowe ewaluacje pokazują, że średni koszt obsługi pytania wynosi 0,005 USD, a najdroższe poprawnie obsłużone przypadki kosztują 0,02 USD. Jak najlepiej ustalić początkowy limit kosztu pojedynczego pytania?",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "Oprzeć limit na średnim koszcie pytania, powiększonym o bufor uwzględniający typowe odchylenia."
+                    },
+                    {
+                      "id": "b",
+                      "text": "Oprzeć limit na najdroższych poprawnie obsłużonych przypadkach, dodając akceptowalny biznesowo bufor."
+                    },
+                    {
+                      "id": "c",
+                      "text": "Ustalić limit na poziomie najdroższego poprawnego przypadku, aby wykrywać odstępstwa od zaobserwowanych przebiegów."
+                    },
+                    {
+                      "id": "d",
+                      "text": "Podzielić dzienny budżet aplikacji przez przewidywaną liczbę pytań i wykorzystać otrzymaną wartość jako limit pojedynczego pytania."
+                    }
+                  ]
+                },
+                {
+                  "id": "0f079e7e-c761-4eb0-8e36-1db3b809e4c1",
+                  "type": "single_choice",
+                  "prompt": "Zespół ustawił timeout strumieniowanej odpowiedzi na dwie sekundy. Podczas testów model regularnie wysyła kolejne fragmenty odpowiedzi, jednak obsługa jednego pytania potrafi trwać kilka minut bez przekroczenia timeoutu. Jak najlepiej rozwiązać ten problem?",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "Zmniejszyć timeout między fragmentami odpowiedzi na podstawie średniego czasu ich generowania."
+                    },
+                    {
+                      "id": "b",
+                      "text": "Ustawić maksymalny czas wykonania każdego narzędzia i pozostawić dotychczasowy timeout strumienia."
+                    },
+                    {
+                      "id": "c",
+                      "text": "Wprowadzić niezależny limit całkowitego czasu obsługi pytania, obejmujący wszystkie wywołania modelu i narzędzi."
+                    },
+                    {
+                      "id": "d",
+                      "text": "Uruchamiać osobny licznik maksymalnego czasu przy każdym kolejnym wywołaniu modelu."
+                    }
+                  ]
+                },
+                {
+                  "id": "6ddff80f-ef22-42f9-9324-f2c40aeb471d",
+                  "type": "single_choice",
+                  "prompt": "W Retroficie limit kosztu obsługi pojedynczego pytania wynosi 0,06 USD. W dotychczasowych wywołaniach modelu wydano 0,055 USD. Kolejne wywołanie kosztuje 0,012 USD, a model w jego wyniku prosi o uruchomienie następnego narzędzia. Co zrobi backend?",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "Przerwie wywołanie modelu po wykorzystaniu pozostałych 0,005 USD."
+                    },
+                    {
+                      "id": "b",
+                      "text": "Uruchomi narzędzie, ponieważ wywołanie modelu rozpoczęło się przed osiągnięciem limitu."
+                    },
+                    {
+                      "id": "c",
+                      "text": "Uruchomi narzędzie, ale nie wykona kolejnego wywołania modelu, ponieważ limit kosztu został już przekroczony."
+                    },
+                    {
+                      "id": "d",
+                      "text": "Zakończy pytanie z błędem bez uruchamiania kolejnego narzędzia, ale rzeczywisty koszt wyniesie 0,067 USD."
+                    }
+                  ]
+                },
+                {
+                  "id": "e222fed1-9065-4082-b9de-3435f1863299",
+                  "type": "single_choice",
+                  "prompt": "Limit kosztu przerwał pętlę agenta w pytaniu, w którym model korzystał już z narzędzi zapisu. Co mogło zostać zapisane w systemie?",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "Nic, ponieważ backend wycofuje w transakcji wszystkie zmiany wykonane w przerwanym pytaniu."
+                    },
+                    {
+                      "id": "b",
+                      "text": "Nowe zgłoszenie zaproponowane na karcie, ponieważ raiseTicket zapisuje zgłoszenie od razu, a karta pozwala je tylko wycofać."
+                    },
+                    {
+                      "id": "c",
+                      "text": "Przypisanie zgłoszenia wykonane we wcześniejszym kroku pętli, ponieważ assignTicket zapisuje zmianę od razu, bez karty."
+                    },
+                    {
+                      "id": "d",
+                      "text": "Zmiana z narzędzia, o które model poprosił w ostatnim kroku, ponieważ backend sprawdza limit kosztu dopiero po jego uruchomieniu."
+                    }
+                  ]
+                },
+                {
+                  "id": "54e70686-d233-4387-a83d-8d58444118e0",
+                  "type": "single_choice",
+                  "prompt": "Asystent zaczął wprowadzać błędne zmiany, więc support włącza w ustawieniach zatrzymanie działań czatu (kill switch). Jak zmienia się działanie Retrofitu?",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "Czat przestaje działać dla wszystkich, także przy odczycie zgłoszeń, a ponowne włączenie wymaga wdrożenia poprawionej wersji."
+                    },
+                    {
+                      "id": "b",
+                      "text": "Model dostaje tylko narzędzia odczytu i informację w prompcie, a potwierdzenie karty wyświetlonej wcześniej zostaje odrzucone."
+                    },
+                    {
+                      "id": "c",
+                      "text": "Model dostaje tylko narzędzia odczytu, ale karty wyświetlone wcześniej można potwierdzić, bo kliknięcie nie przechodzi przez model."
+                    },
+                    {
+                      "id": "d",
+                      "text": "Zatrzymane zostają wszystkie zmiany zgłoszeń, także na stronie zgłoszenia i przez API REST, do czasu wyłączenia blokady."
+                    }
+                  ]
+                },
+                {
+                  "id": "15bdcb87-1621-4543-aa67-3d80e20f555b",
+                  "type": "single_choice",
+                  "prompt": "Zespół przygotowuje proces CI/CD dla aplikacji wykorzystującej asystenta AI. Ewaluacje wymagają wywołań rzeczywistego modelu, generują koszty i nie zawsze dają identyczne wyniki. Jak najlepiej uwzględnić je w procesie wydawania aplikacji?",
+                  "options": [
+                    {
+                      "id": "a",
+                      "text": "Uruchamiać ewaluacje przed wydaniem i stosować jeden wspólny próg skuteczności dla wszystkich przypadków."
+                    },
+                    {
+                      "id": "b",
+                      "text": "Uruchamiać ewaluacje przed wydaniem i uzależniać wdrożenie od spełnienia ustalonych kryteriów jakości, uwzględniających istotność poszczególnych przypadków."
+                    },
+                    {
+                      "id": "c",
+                      "text": "Blokować wydanie na podstawie testów deterministycznych, a wyniki ewaluacji wykorzystywać wyłącznie do identyfikowania obszarów wymagających poprawy."
+                    },
+                    {
+                      "id": "d",
+                      "text": "Blokować wydanie przy każdym nieudanym przypadku ewaluacyjnym, niezależnie od jego znaczenia dla działania aplikacji."
                     }
                   ]
                 }
